@@ -4,14 +4,15 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from multiprocessing import Pool
 
 W, H, FPS = 1080, 1920, 30
-F = '/usr/share/fonts/truetype/google-fonts/'
+import os
+F = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fontes') + '/'
 OUT = '/tmp/reel_out'
 TMP = '/tmp/reel_tmp'
 os.makedirs(OUT, exist_ok=True); os.makedirs(TMP, exist_ok=True)
 
 def pop(s): return ImageFont.truetype(F + 'Poppins-Bold.ttf', s)
 def popm(s): return ImageFont.truetype(F + 'Poppins-Medium.ttf', s)
-def anton(s): return ImageFont.truetype(F + 'ofl/anton/Anton-Regular.ttf', s)
+def anton(s): return ImageFont.truetype(F + 'Anton-Regular.ttf', s)
 
 GOLD_TOP, GOLD_BOT = (255, 238, 160), (216, 150, 24)
 RED = (214, 40, 40)

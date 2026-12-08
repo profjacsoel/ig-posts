@@ -28,6 +28,18 @@ def hoje():
 def run(*a, **k):
     return subprocess.run(a, check=True, capture_output=True, text=True, **k).stdout.strip()
 
+def esperar_url(url, tentativas=12, pausa=10):
+    """Espera o arquivo ficar publico no GitHub (cache do raw pode atrasar)."""
+    import urllib.request, time
+    for i in range(tentativas):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(url, method='HEAD'), timeout=20)
+            if r.status == 200: return True
+        except Exception:
+            pass
+        time.sleep(pausa)
+    return False
+
 def main():
     slot = sys.argv[1]
     teste = '--teste' in sys.argv
@@ -90,6 +102,7 @@ def main():
         run('git', 'push', 'origin', 'HEAD:main')
         sha = run('git', 'rev-parse', 'HEAD')
     out['midia_url'] = RAW + f'{pasta_rel}/{midia}'
+    out['url_publica_ok'] = esperar_url(out['midia_url'])
     if sha: out['midia_url_cdn'] = f'https://cdn.jsdelivr.net/gh/{REPO}@{sha}/{pasta_rel}/{midia}'
     out['gabarito_de_hoje_url'] = RAW + f'{pasta_rel}/gabarito.jpg'
     out['story_gabarito_anterior_url'] = (RAW + gab_pend) if gab_pend else None

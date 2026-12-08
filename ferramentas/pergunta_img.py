@@ -7,8 +7,9 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H = 1080, 1350
 HERE = os.path.dirname(os.path.abspath(__file__))
-MONT = '/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf'
-ANTON = '/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf'
+_FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fontes')
+MONT = os.path.join(_FD, 'Montserrat[wght].ttf')
+ANTON = os.path.join(_FD, 'Anton-Regular.ttf')
 GOLD = (231, 183, 47)
 RED = (220, 38, 38)
 WHITE = (255, 255, 255)
