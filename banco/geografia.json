@@ -10,7 +10,8 @@
    "entrou pelo médio Parnaíba no século XVIII, trazida por criadores nordestinos, em meio a conflitos com os indígenas."
   ],
   "gab": "E",
-  "com": "A frente litorânea, formada por portugueses, indígenas e jesuítas, partiu do Golfão e seguiu rios como o Mearim, originando núcleos como Alcântara e Cururupu. A pastoril veio depois, pelo médio Parnaíba, no século XVIII, rumo ao cerrado (Pastos Bons), com criadores de várias capitanias do Nordeste e conflitos com indígenas (IMESC). Inverter a cronologia, atribuir a fundação de São Luís aos criadores de gado ou ligar a ocupação à Companhia do século XVIII contraria o texto."
+  "com": "A frente litorânea, formada por portugueses, indígenas e jesuítas, partiu do Golfão e seguiu rios como o Mearim, originando núcleos como Alcântara e Cururupu. A pastoril veio depois, pelo médio Parnaíba, no século XVIII, rumo ao cerrado (Pastos Bons), com criadores de várias capitanias do Nordeste e conflitos com indígenas (IMESC). Inverter a cronologia, atribuir a fundação de São Luís aos criadores de gado ou ligar a ocupação à Companhia do século XVIII contraria o texto.",
+  "tema": "História"
  },
  {
   "id": "GH1-05",
@@ -23,7 +24,8 @@
    "uma vegetação de clima temperado, com araucárias e campos de altitude, presente nas chapadas do sul do estado."
   ],
   "gab": "A",
-  "com": "A Mata dos Cocais é, segundo o IMESC, zona de transição entre Amazônia, Caatinga e Cerrado, com palmeiras como o babaçu. Floresta densa de terra firme, mangue, dunas e vegetação de clima temperado descrevem outras formações e não correspondem a ela."
+  "com": "A Mata dos Cocais é, segundo o IMESC, zona de transição entre Amazônia, Caatinga e Cerrado, com palmeiras como o babaçu. Floresta densa de terra firme, mangue, dunas e vegetação de clima temperado descrevem outras formações e não correspondem a ela.",
+  "tema": "Geografia"
  },
  {
   "id": "GH1-06",
@@ -36,7 +38,8 @@
    "ocupa o leste do estado e é a principal bacia de domínio federal, ao lado das bacias do Gurupi e do Tocantins."
   ],
   "gab": "A",
-  "com": "O Mearim está inteiramente no Maranhão, o que o torna bacia de domínio estadual, e o sistema Mearim–Pindaré–Grajaú deságua na Baía de São Marcos. As bacias federais do estado são Gurupi, Parnaíba, Tocantins e Ararandeua, e o sistema Itapecuru–Munim deságua na Baía de São José."
+  "com": "O Mearim está inteiramente no Maranhão, o que o torna bacia de domínio estadual, e o sistema Mearim–Pindaré–Grajaú deságua na Baía de São Marcos. As bacias federais do estado são Gurupi, Parnaíba, Tocantins e Ararandeua, e o sistema Itapecuru–Munim deságua na Baía de São José.",
+  "tema": "Geografia"
  },
  {
   "id": "GH1-08",
@@ -49,7 +52,8 @@
    "um deserto de clima árido, sem chuvas ao longo do ano, onde as lagoas se formam apenas por afloramento de aquíferos."
   ],
   "gab": "D",
-  "com": "O IMESC descreve os Lençóis como grande planície costeira de dunas com lagoas sazonais e perenes; as lagoas resultam das chuvas do período chuvoso. Não se trata de chapada, floresta densa, sítio arqueológico nem deserto árido."
+  "com": "O IMESC descreve os Lençóis como grande planície costeira de dunas com lagoas sazonais e perenes; as lagoas resultam das chuvas do período chuvoso. Não se trata de chapada, floresta densa, sítio arqueológico nem deserto árido.",
+  "tema": "Geografia"
  },
  {
   "id": "GH1-10",
@@ -62,7 +66,8 @@
    "Imperatriz é capital da Região Geográfica Intermediária de Caxias e a segunda maior do estado em população urbana."
   ],
   "gab": "A",
-  "com": "Apenas São Luís e São José de Ribamar estão na Ilha; Imperatriz, Timon e Caxias ficam fora dela, e Timon integra a RIDE de Teresina. Imperatriz, e não Caxias, é a segunda mais populosa, e a Intermediária de Imperatriz tem sede na própria cidade."
+  "com": "Apenas São Luís e São José de Ribamar estão na Ilha; Imperatriz, Timon e Caxias ficam fora dela, e Timon integra a RIDE de Teresina. Imperatriz, e não Caxias, é a segunda mais populosa, e a Intermediária de Imperatriz tem sede na própria cidade.",
+  "tema": "Geografia"
  },
  {
   "id": "GH1-17",
@@ -75,7 +80,8 @@
    "à criação da Companhia Geral do Grão-Pará e Maranhão, que passou a controlar o comércio da capital."
   ],
   "gab": "D",
-  "com": "A França Equinocial durou cerca de três anos e terminou com a derrota francesa em Guaxenduba (1614) e a saída em 1615. Os holandeses chegaram só em 1641; Beckman (1684), a Companhia (1755) e a Balaiada (1838) são posteriores."
+  "com": "A França Equinocial durou cerca de três anos e terminou com a derrota francesa em Guaxenduba (1614) e a saída em 1615. Os holandeses chegaram só em 1641; Beckman (1684), a Companhia (1755) e a Balaiada (1838) são posteriores.",
+  "tema": "História"
  },
  {
   "id": "GH1-20",
@@ -88,7 +94,8 @@
    "o fim da escravidão no Maranhão, que reduziu os custos de produção e atraiu investimentos ingleses."
   ],
   "gab": "D",
-  "com": "Segundo Nunes Dias, o bloqueio dos portos do sul dos Estados Unidos durante a guerra de independência abriu espaço ao algodão maranhense, com apoio da Companhia Geral. As ferrovias são posteriores (a Carajás é do século XX), e a escravidão só terminou em 1888."
+  "com": "Segundo Nunes Dias, o bloqueio dos portos do sul dos Estados Unidos durante a guerra de independência abriu espaço ao algodão maranhense, com apoio da Companhia Geral. As ferrovias são posteriores (a Carajás é do século XX), e a escravidão só terminou em 1888.",
+  "tema": "História"
  },
  {
   "id": "GH1-24",
@@ -101,7 +108,8 @@
    "Raimundo Gomes invadir a cadeia da vila para libertar companheiros recrutados à força, o que deflagrou o levante no interior."
   ],
   "gab": "E",
-  "com": "Raimundo Gomes, ligado à Balaiada desde o início, invadiu a cadeia da Vila da Manga em 13 de dezembro de 1838 para libertar companheiros recrutados à força. Lima e Silva só chegou depois, para reprimir; o Balaio (Manuel Francisco dos Anjos Ferreira) e Negro Cosme foram outros líderes do movimento."
+  "com": "Raimundo Gomes, ligado à Balaiada desde o início, invadiu a cadeia da Vila da Manga em 13 de dezembro de 1838 para libertar companheiros recrutados à força. Lima e Silva só chegou depois, para reprimir; o Balaio (Manuel Francisco dos Anjos Ferreira) e Negro Cosme foram outros líderes do movimento.",
+  "tema": "História"
  },
  {
   "id": "GH1-25",
@@ -114,7 +122,8 @@
    "foi liderado por estudantes, no contexto da abertura política, contra sucessivos aumentos das passagens de ônibus."
   ],
   "gab": "E",
-  "com": "Em 1979, ano da Lei de Anistia e da reorganização da UNE, estudantes da UFMA e da FESMA (atual UEMA) lideraram protestos contra os aumentos das"
+  "com": "Em 1979, ano da Lei de Anistia e da reorganização da UNE, estudantes da UFMA e da FESMA (atual UEMA) lideraram protestos contra os aumentos das",
+  "tema": "História"
  },
  {
   "id": "GH1-27",
@@ -127,7 +136,8 @@
    "a Cavalhada e a Festa Junina, celebradas em todo o estado."
   ],
   "gab": "B",
-  "com": "Questão adaptada do TJMA 2019. O Tambor de Crioula foi registrado em 2007 (Formas de Expressão) e o Bumba meu boi em 2011 (Celebrações). O reggae é reconhecido por lei federal (Capital Nacional do Reggae), e não por registro do IPHAN; as demais manifestações citadas não constam como registros do IPHAN no Maranhão."
+  "com": "Questão adaptada do TJMA 2019. O Tambor de Crioula foi registrado em 2007 (Formas de Expressão) e o Bumba meu boi em 2011 (Celebrações). O reggae é reconhecido por lei federal (Capital Nacional do Reggae), e não por registro do IPHAN; as demais manifestações citadas não constam como registros do IPHAN no Maranhão.",
+  "tema": "História"
  },
  {
   "id": "GH1-28",
@@ -140,7 +150,8 @@
    "o conjunto de edifícios modernistas construídos na década de 1950, em torno do Porto do Itaqui."
   ],
   "gab": "C",
-  "com": "O IPHAN destaca o conjunto de edificações no traçado de cidade colonial portuguesa, com sobrados e azulejos. Dunas e lagoas são dos Lençóis, a ocupação holandesa foi breve (1641–1644) e o centro histórico não tem pirâmides nem arquitetura modernista como elemento central."
+  "com": "O IPHAN destaca o conjunto de edificações no traçado de cidade colonial portuguesa, com sobrados e azulejos. Dunas e lagoas são dos Lençóis, a ocupação holandesa foi breve (1641–1644) e o centro histórico não tem pirâmides nem arquitetura modernista como elemento central.",
+  "tema": "História"
  },
  {
   "id": "GH2-02",
@@ -153,7 +164,8 @@
    "áreas de uso livre, desde que o proprietário comprove a regularidade da posse e o pagamento do imposto territorial."
   ],
   "gab": "B",
-  "com": "O art. 4º, VII, define como APP “os manguezais, em toda a sua extensão”, independentemente de estarem em terras indígenas, unidades de conservação ou imóveis da Amazônia Legal. Mesmo assim, sofrem com urbanização, poluição e pesca predatória."
+  "com": "O art. 4º, VII, define como APP “os manguezais, em toda a sua extensão”, independentemente de estarem em terras indígenas, unidades de conservação ou imóveis da Amazônia Legal. Mesmo assim, sofrem com urbanização, poluição e pesca predatória.",
+  "tema": "Geografia"
  },
  {
   "id": "GH2-03",
@@ -166,7 +178,8 @@
    "o fenômeno La Niña, que torna o clima semiárido em todo o território e reduz as chuvas do período chuvoso."
   ],
   "gab": "A",
-  "com": "O IMESC aponta a ZCIT, com apoio da massa Equatorial Continental no noroeste, como responsável pela distribuição das chuvas. A La Niña, ao contrário do que diz o enunciado errado, tende a aumentar as chuvas; Humboldt é corrente do Pacífico, e geadas não são típicas do estado."
+  "com": "O IMESC aponta a ZCIT, com apoio da massa Equatorial Continental no noroeste, como responsável pela distribuição das chuvas. A La Niña, ao contrário do que diz o enunciado errado, tende a aumentar as chuvas; Humboldt é corrente do Pacífico, e geadas não são típicas do estado.",
+  "tema": "Geografia"
  },
  {
   "id": "GH2-06",
@@ -179,7 +192,8 @@
    "Mearim, Parnaíba, Pindaré e Tocantins."
   ],
   "gab": "D",
-  "com": "As federais são Gurupi, Parnaíba, Tocantins e Ararandeua; as 11 estaduais incluem Mearim, Itapecuru, Pindaré, Munim, Turiaçu e Preguiças. O Mearim, inteiramente no estado, é estadual."
+  "com": "As federais são Gurupi, Parnaíba, Tocantins e Ararandeua; as 11 estaduais incluem Mearim, Itapecuru, Pindaré, Munim, Turiaçu e Preguiças. O Mearim, inteiramente no estado, é estadual.",
+  "tema": "Geografia"
  },
  {
   "id": "GH2-08",
@@ -192,7 +206,8 @@
    "à fundação de uma colônia francesa no século XVII, que deu origem ao núcleo urbano e ao porto fluvial."
   ],
   "gab": "A",
-  "com": "Segundo o IBGE, a Belém–Brasília (iniciada em 1958) tirou Imperatriz do isolamento. A povoação nasceu em 1852, como Colônia Militar de Santa Tereza do Tocantins, e hoje abriga o polo de celulose da Suzano."
+  "com": "Segundo o IBGE, a Belém–Brasília (iniciada em 1958) tirou Imperatriz do isolamento. A povoação nasceu em 1852, como Colônia Militar de Santa Tereza do Tocantins, e hoje abriga o polo de celulose da Suzano.",
+  "tema": "Geografia"
  },
  {
   "id": "GH2-09",
@@ -205,7 +220,8 @@
    "ao turismo nos Lençóis Maranhenses, cuja entrada principal se localiza no município e atrai investidores."
   ],
   "gab": "A",
-  "com": "O IMESC liga o crescimento de Balsas ao agronegócio e à migração de sulistas. O município lidera soja e milho, e é o maior produtor de milho do"
+  "com": "O IMESC liga o crescimento de Balsas ao agronegócio e à migração de sulistas. O município lidera soja e milho, e é o maior produtor de milho do",
+  "tema": "Geografia"
  },
  {
   "id": "GH2-13",
@@ -218,7 +234,8 @@
    "nenhuma área do Maranhão, que integra apenas a região Nordeste."
   ],
   "gab": "B",
-  "com": "O art. 3º, I, inclui o Maranhão na Amazônia Legal na porção a oeste do meridiano de 44° O. Isso não significa que todo o estado seja amazônico: o Cerrado ocupa 64,15% do território."
+  "com": "O art. 3º, I, inclui o Maranhão na Amazônia Legal na porção a oeste do meridiano de 44° O. Isso não significa que todo o estado seja amazônico: o Cerrado ocupa 64,15% do território.",
+  "tema": "Geografia"
  },
  {
   "id": "GH2-14",
@@ -231,7 +248,8 @@
    "os holandeses ocuparam a cidade em 1641 e foram expulsos cerca de três anos depois, consolidando-se a colonização portuguesa."
   ],
   "gab": "E",
-  "com": "O IBGE e o IMESC registram a ocupação em 1641 e a expulsão cerca de três anos depois (1644, ou 1645 na fonte do IBGE). A fundação foi francesa, em 1612, e a Companhia Geral só surgiu em 1755."
+  "com": "O IBGE e o IMESC registram a ocupação em 1641 e a expulsão cerca de três anos depois (1644, ou 1645 na fonte do IBGE). A fundação foi francesa, em 1612, e a Companhia Geral só surgiu em 1755.",
+  "tema": "História"
  },
  {
   "id": "GH2-18",
@@ -244,7 +262,8 @@
    "Revolta de Beckman."
   ],
   "gab": "B",
-  "com": "A Setembrada (1831–1832) dirigiu-se contra o “partido lusitano recolonizador” (GALVES, 2021). A Cabanagem ocorreu no Grão-Pará, a Sabinada na Bahia, a Balaiada em 1838–1841 e Beckman em 1684."
+  "com": "A Setembrada (1831–1832) dirigiu-se contra o “partido lusitano recolonizador” (GALVES, 2021). A Cabanagem ocorreu no Grão-Pará, a Sabinada na Bahia, a Balaiada em 1838–1841 e Beckman em 1684.",
+  "tema": "História"
  },
  {
   "id": "GH2-25",
@@ -257,7 +276,8 @@
    "o Tambor de Crioula como patrimônio imaterial do Brasil."
   ],
   "gab": "B",
-  "com": "A lei concede a São Luís o título de Capital Nacional do Reggae (PL nº 81/2020). O reggae chegou nos anos 1970, com dança “agarradinho” e radiolas, e a cidade tem um Museu do Reggae. Os demais reconhecimentos têm outras bases legais."
+  "com": "A lei concede a São Luís o título de Capital Nacional do Reggae (PL nº 81/2020). O reggae chegou nos anos 1970, com dança “agarradinho” e radiolas, e a cidade tem um Museu do Reggae. Os demais reconhecimentos têm outras bases legais.",
+  "tema": "Geografia"
  },
  {
   "id": "GH2-28",
@@ -270,7 +290,8 @@
    "das Celebrações e das Formas de Expressão."
   ],
   "gab": "E",
-  "com": "O Complexo Cultural do Bumba meu boi foi inscrito no Livro das Celebrações (2011); o Tambor de Crioula, no Livro das Formas de Expressão (2007). Os bens imateriais são registrados; os materiais, tombados."
+  "com": "O Complexo Cultural do Bumba meu boi foi inscrito no Livro das Celebrações (2011); o Tambor de Crioula, no Livro das Formas de Expressão (2007). Os bens imateriais são registrados; os materiais, tombados.",
+  "tema": "História"
  },
  {
   "id": "GH3-03",
@@ -283,7 +304,8 @@
    "Metropolitana, Cocais, Gerais de Balsas, Pindaré e Lençóis."
   ],
   "gab": "C",
-  "com": "A divisão de 2017 tem cinco Intermediárias: São Luís, Santa Inês–Bacabal, Caxias, Presidente Dutra e Imperatriz. Norte, Sul, Leste, Oeste e Centro são as mesorregiões de 1990, e a última lista mistura nomes das Regiões de Desenvolvimento do IMESC."
+  "com": "A divisão de 2017 tem cinco Intermediárias: São Luís, Santa Inês–Bacabal, Caxias, Presidente Dutra e Imperatriz. Norte, Sul, Leste, Oeste e Centro são as mesorregiões de 1990, e a última lista mistura nomes das Regiões de Desenvolvimento do IMESC.",
+  "tema": "Geografia"
  },
  {
   "id": "GH3-08",
@@ -296,7 +318,8 @@
    "que resultou em lei federal que regulamentou a atividade das quebradeiras como trabalho autônomo e protegido."
   ],
   "gab": "C",
-  "com": "Questão adaptada do DPE-MA 2026. O “Babaçu Livre” é a luta das quebradeiras pelo livre acesso aos babaçuais, inclusive em propriedades privadas, e pela proteção das palmeiras; há leis municipais nesse sentido, e não lei federal."
+  "com": "Questão adaptada do DPE-MA 2026. O “Babaçu Livre” é a luta das quebradeiras pelo livre acesso aos babaçuais, inclusive em propriedades privadas, e pela proteção das palmeiras; há leis municipais nesse sentido, e não lei federal.",
+  "tema": "Geografia"
  },
  {
   "id": "GH3-14",
@@ -309,7 +332,8 @@
    "a ligação com a Guiné e a Costa da Mina, e não com Angola, em volume bem menor que o da Bahia e de Pernambuco."
   ],
   "gab": "E",
-  "com": "Chambouleyron (2006): o “Atlântico equatorial” ligava o Maranhão à Guiné e à Costa da Mina; o volume provavelmente não passou de 1.500 escravizados entre os anos 1670 e o início do século XVIII."
+  "com": "Chambouleyron (2006): o “Atlântico equatorial” ligava o Maranhão à Guiné e à Costa da Mina; o volume provavelmente não passou de 1.500 escravizados entre os anos 1670 e o início do século XVIII.",
+  "tema": "História"
  },
  {
   "id": "GH3-15",
@@ -322,7 +346,8 @@
    "ouro, diamantes e prata."
   ],
   "gab": "B",
-  "com": "Segundo Nunes Dias, as exportações de São Luís para Lisboa destacavam algodão, arroz e atanados; São Luís foi o 4º centro exportador de algodão e arroz do Brasil (IBGE). Soja e alumina são exportações atuais."
+  "com": "Segundo Nunes Dias, as exportações de São Luís para Lisboa destacavam algodão, arroz e atanados; São Luís foi o 4º centro exportador de algodão e arroz do Brasil (IBGE). Soja e alumina são exportações atuais.",
+  "tema": "História"
  },
  {
   "id": "GH3-18",
@@ -335,7 +360,8 @@
    "chefiar milhares de escravizados aquilombados que se juntaram à revolta."
   ],
   "gab": "E",
-  "com": "Cosme Bento das Chagas, o Negro Cosme, chefiou milhares de escravizados quilombolas (UEMA, 2019). A repressão foi comandada por Lima e Silva."
+  "com": "Cosme Bento das Chagas, o Negro Cosme, chefiou milhares de escravizados quilombolas (UEMA, 2019). A repressão foi comandada por Lima e Silva.",
+  "tema": "História"
  },
  {
   "id": "GH3-19",
@@ -348,7 +374,8 @@
    "celebrou a expulsão dos holandeses da cidade e a retomada do controle português."
   ],
   "gab": "B",
-  "com": "Sousa (2019): as Exposições Estaduais de 1912 foram o primeiro gesto público a conferir aos franceses a paternidade da cidade, alinhado às concepções republicanas."
+  "com": "Sousa (2019): as Exposições Estaduais de 1912 foram o primeiro gesto público a conferir aos franceses a paternidade da cidade, alinhado às concepções republicanas.",
+  "tema": "História"
  },
  {
   "id": "GH3-20",
@@ -361,7 +388,8 @@
    "liderar a Balaiada contra o governo imperial, ao lado de Raimundo Gomes."
   ],
   "gab": "C",
-  "com": "Costa (in BERNAT et al., 2019): Paulo Ramos promoveu reformas administrativas e urbanísticas em São Luís, alinhadas ao varguismo. A Lei de Terras é de 1969 e os grandes projetos, dos anos 1970–1980."
+  "com": "Costa (in BERNAT et al., 2019): Paulo Ramos promoveu reformas administrativas e urbanísticas em São Luís, alinhadas ao varguismo. A Lei de Terras é de 1969 e os grandes projetos, dos anos 1970–1980.",
+  "tema": "História"
  },
  {
   "id": "GH3-21",
@@ -374,7 +402,8 @@
    "à transferência da capital do Brasil para São Luís, na década de 1960."
   ],
   "gab": "D",
-  "com": "Abrantes e Santos (2021) associam a urbanização acelerada ao êxodo rural, num período de conflitos agrários (Lei de Terras de 1969) e de grandes projetos. A população quase triplicou (cerca de 169%)."
+  "com": "Abrantes e Santos (2021) associam a urbanização acelerada ao êxodo rural, num período de conflitos agrários (Lei de Terras de 1969) e de grandes projetos. A população quase triplicou (cerca de 169%).",
+  "tema": "Geografia"
  },
  {
   "id": "GH3-24",
@@ -387,7 +416,8 @@
    "recuperar as dunas dos Lençóis Maranhenses, ameaçadas pelo turismo, e criar um parque estadual na região de Barreirinhas."
   ],
   "gab": "D",
-  "com": "IPHAN-MA: o Projeto Praia Grande (1981) foi pioneiro e consolidou-se com o Projeto Reviver (1987), que restaurou casarões com base no álbum fotográfico de Gaudêncio Cunha (1908). O Centro Histórico é Patrimônio Mundial desde 1997."
+  "com": "IPHAN-MA: o Projeto Praia Grande (1981) foi pioneiro e consolidou-se com o Projeto Reviver (1987), que restaurou casarões com base no álbum fotográfico de Gaudêncio Cunha (1908). O Centro Histórico é Patrimônio Mundial desde 1997.",
+  "tema": "História"
  },
  {
   "id": "GH3-25",
@@ -400,7 +430,8 @@
    "terem fundado o Tambor de Crioula, registrado em 2007."
   ],
   "gab": "D",
-  "com": "Edições Câmara (Imortais): Coelho Neto (cadeira 2), Aluísio Azevedo (4), Artur Azevedo (29) e Graça Aranha (38) são maranhenses fundadores da ABL. Gonçalves Dias e Joaquim Serra são patronos."
+  "com": "Edições Câmara (Imortais): Coelho Neto (cadeira 2), Aluísio Azevedo (4), Artur Azevedo (29) e Graça Aranha (38) são maranhenses fundadores da ABL. Gonçalves Dias e Joaquim Serra são patronos.",
+  "tema": "História"
  },
  {
   "id": "GH3-26",
@@ -413,7 +444,8 @@
    "uma fortaleza francesa construída em 1612 na Ilha do Maranhão, preservada pelo IPHAN como monumento militar."
   ],
   "gab": "A",
-  "com": "A Casa das Minas (jeje, Rua de São Pantaleão) foi tombada em 2002, o terceiro terreiro tombado do país (UEMA, 2019). Seu vodum de referência é Zomadonu."
+  "com": "A Casa das Minas (jeje, Rua de São Pantaleão) foi tombada em 2002, o terceiro terreiro tombado do país (UEMA, 2019). Seu vodum de referência é Zomadonu.",
+  "tema": "História"
  },
  {
   "id": "GH3-27",
@@ -426,7 +458,8 @@
    "são os únicos municípios com territórios quilombolas titulados pela União."
   ],
   "gab": "B",
-  "com": "IBGE (Censo 2022): Alcântara (122 localidades) e Itapecuru Mirim (121) lideram, e também têm as maiores populações quilombolas (15.608 e 14.511)."
+  "com": "IBGE (Censo 2022): Alcântara (122 localidades) e Itapecuru Mirim (121) lideram, e também têm as maiores populações quilombolas (15.608 e 14.511).",
+  "tema": "Geografia"
  },
  {
   "id": "GH4-01",
@@ -439,7 +472,8 @@
    "o Oceano Atlântico ao norte, o Piauí a oeste, o Pará a leste e o Tocantins ao sul."
   ],
   "gab": "A",
-  "com": "O IMESC (2025a) registra a divisa com o Piauí a leste, o Pará a oeste, o Tocantins ao sul e o Oceano Atlântico ao norte. A área oficial é de 329.651,463 km², com 217 municípios."
+  "com": "O IMESC (2025a) registra a divisa com o Piauí a leste, o Pará a oeste, o Tocantins ao sul e o Oceano Atlântico ao norte. A área oficial é de 329.651,463 km², com 217 municípios.",
+  "tema": "Geografia"
  },
  {
   "id": "GH4-02",
@@ -452,7 +486,8 @@
    "PIB, população, ligação viária, estrutura urbana, presença de órgãos públicos e posição geográfica."
   ],
   "gab": "E",
-  "com": "O IMESC (2020) escolheu os polos por PIB, população, ligação viária, estrutura urbana, presença de órgãos públicos e posição geográfica, considerando ainda a REGIC, as identidades históricas e culturais e as formas de relevo."
+  "com": "O IMESC (2020) escolheu os polos por PIB, população, ligação viária, estrutura urbana, presença de órgãos públicos e posição geográfica, considerando ainda a REGIC, as identidades históricas e culturais e as formas de relevo.",
+  "tema": "Geografia"
  },
  {
   "id": "GH4-07",
@@ -465,7 +500,8 @@
    "Codó, Açailândia, Bacabal e Balsas."
   ],
   "gab": "E",
-  "com": "Os dez: São Luís, Imperatriz, São José de Ribamar, Timon, Caxias, Paço do Lumiar, Codó, Açailândia, Bacabal e Balsas (IBGE, Censo 2022)."
+  "com": "Os dez: São Luís, Imperatriz, São José de Ribamar, Timon, Caxias, Paço do Lumiar, Codó, Açailândia, Bacabal e Balsas (IBGE, Censo 2022).",
+  "tema": "Geografia"
  },
  {
   "id": "GH4-09",
@@ -478,7 +514,8 @@
    "no cultivo de arroz irrigado, em áreas de várzea dos rios Mearim e Pindaré."
   ],
   "gab": "A",
-  "com": "O IMESC (2025b): a silvicultura de eucalipto avança, inclusive perto de nascentes; em 2023 a área chegou a 244,6 mil ha, com maiores áreas em Açailândia, Itinga do Maranhão, Grajaú, Bom Jardim e Santa Quitéria. O Polo de celulose de Imperatriz (Suzano) está ligado a essa produção."
+  "com": "O IMESC (2025b): a silvicultura de eucalipto avança, inclusive perto de nascentes; em 2023 a área chegou a 244,6 mil ha, com maiores áreas em Açailândia, Itinga do Maranhão, Grajaú, Bom Jardim e Santa Quitéria. O Polo de celulose de Imperatriz (Suzano) está ligado a essa produção.",
+  "tema": "Geografia"
  },
  {
   "id": "GH4-10",
@@ -491,7 +528,8 @@
    "a ampliação do monopólio de empresas privadas sobre os territórios tradicionais."
   ],
   "gab": "C",
-  "com": "O IMESC (2020) lista políticas públicas para comunidades quilombolas e postos de saúde em territórios quilombolas; na RD das Reentrâncias, as áreas quilombolas aparecem entre as potencialidades."
+  "com": "O IMESC (2020) lista políticas públicas para comunidades quilombolas e postos de saúde em territórios quilombolas; na RD das Reentrâncias, as áreas quilombolas aparecem entre as potencialidades.",
+  "tema": "Geografia"
  },
  {
   "id": "GH4-11",
@@ -504,7 +542,8 @@
    "os franceses proibiram a presença de capuchinhos na ilha, para evitar conflitos com os colonos."
   ],
   "gab": "B",
-  "com": "Viveiros (1945): as Leis Fundamentais (17 ordenações) equiparavam os direitos do índio aos do colono. Os franceses mantiveram aliança com os tupinambás, e a colônia durou cerca de três anos."
+  "com": "Viveiros (1945): as Leis Fundamentais (17 ordenações) equiparavam os direitos do índio aos do colono. Os franceses mantiveram aliança com os tupinambás, e a colônia durou cerca de três anos.",
+  "tema": "História"
  },
  {
   "id": "GH4-12",
@@ -517,7 +556,8 @@
    "Manuel Beckman e Domingos Gonçalves de Magalhães."
   ],
   "gab": "A",
-  "com": "Claude d’Abbeville e Yves d’Évreux foram os cronistas capuchinhos. O livro de Yves d’Évreux teve os exemplares destruídos para não comprometer a aliança franco-espanhola; um exemplar foi redescoberto em 1835 (FERRO, 2021). La Touche e Rasilly foram os fundadores."
+  "com": "Claude d’Abbeville e Yves d’Évreux foram os cronistas capuchinhos. O livro de Yves d’Évreux teve os exemplares destruídos para não comprometer a aliança franco-espanhola; um exemplar foi redescoberto em 1835 (FERRO, 2021). La Touche e Rasilly foram os fundadores.",
+  "tema": "História"
  },
  {
   "id": "GH4-13",
@@ -530,7 +570,8 @@
    "a adesão do Maranhão à Independência, com apoio da frota de Cochrane."
   ],
   "gab": "D",
-  "com": "Chambouleyron: expulsão dos jesuítas, prisão de autoridades e fim do estanco; Gomes Freire de Andrade executou dois líderes e devolveu aos religiosos suas igrejas. A Companhia Geral foi criada só em 1755."
+  "com": "Chambouleyron: expulsão dos jesuítas, prisão de autoridades e fim do estanco; Gomes Freire de Andrade executou dois líderes e devolveu aos religiosos suas igrejas. A Companhia Geral foi criada só em 1755.",
+  "tema": "História"
  },
  {
   "id": "GH4-14",
@@ -543,7 +584,8 @@
    "a elite rejeitou a educação europeia e fundou, em Alcântara, a primeira universidade do Brasil."
   ],
   "gab": "A",
-  "com": "IBGE (histórico de Alcântara): engenhos, conventos e grande número de escravizados; as famílias ricas mandavam os filhos estudar em Coimbra. O apogeu veio ao ser elevada a cidade (1836)."
+  "com": "IBGE (histórico de Alcântara): engenhos, conventos e grande número de escravizados; as famílias ricas mandavam os filhos estudar em Coimbra. O apogeu veio ao ser elevada a cidade (1836).",
+  "tema": "História"
  },
  {
   "id": "GH4-15",
@@ -556,7 +598,8 @@
    "isolamento total até a abertura da Belém–Brasília, em 1958, e ausência de indústrias no período."
   ],
   "gab": "B",
-  "com": "IBGE: até 1790, levas de escravizados africanos (57% da população); fábrica de tecidos em 1892; trilhos da ferrovia em 1920; imigrantes sírios no comércio. Codó também é referência do Terecô."
+  "com": "IBGE: até 1790, levas de escravizados africanos (57% da população); fábrica de tecidos em 1892; trilhos da ferrovia em 1920; imigrantes sírios no comércio. Codó também é referência do Terecô.",
+  "tema": "História"
  },
  {
   "id": "GH4-16",
@@ -569,7 +612,8 @@
    "a província era governada por capitães-mores hereditários, e o Conselho foi extinto em 1823."
   ],
   "gab": "D",
-  "com": "Galves e Cirino (2021): presidente nomeado pelo imperador (Carta de 20/10/1823); Conselho de Presidência com seis membros eleitos (no Maranhão, de 1825 a 1834), extinto pelo Ato Adicional de 1834."
+  "com": "Galves e Cirino (2021): presidente nomeado pelo imperador (Carta de 20/10/1823); Conselho de Presidência com seis membros eleitos (no Maranhão, de 1825 a 1834), extinto pelo Ato Adicional de 1834.",
+  "tema": "História"
  },
  {
   "id": "GH4-17",
@@ -582,7 +626,8 @@
    "fundou o jornal O Censor Maranhense e defendeu a abolição imediata da escravidão."
   ],
   "gab": "C",
-  "com": "Galves e Cirino (2021): em 1825, Cochrane adiou a posse de Pedro José da Costa Barros, suspendeu a Constituição e instaurou a Lei Militar; o redator de O Censor Maranhense foi deportado por criticá-lo."
+  "com": "Galves e Cirino (2021): em 1825, Cochrane adiou a posse de Pedro José da Costa Barros, suspendeu a Constituição e instaurou a Lei Militar; o redator de O Censor Maranhense foi deportado por criticá-lo.",
+  "tema": "História"
  },
  {
   "id": "GH4-18",
@@ -595,7 +640,8 @@
    "terminou em 1831, com a abdicação de D. Pedro I e a Setembrada."
   ],
   "gab": "B",
-  "com": "A Balaiada (1838–1841) ocorreu no leste do Maranhão, alcançou o Piauí e o Ceará e foi reprimida por Lima e Silva (UEMA, 2019). Foi uma revolta do período regencial, e não colonial."
+  "com": "A Balaiada (1838–1841) ocorreu no leste do Maranhão, alcançou o Piauí e o Ceará e foi reprimida por Lima e Silva (UEMA, 2019). Foi uma revolta do período regencial, e não colonial.",
+  "tema": "História"
  },
  {
   "id": "GH4-19",
@@ -608,7 +654,8 @@
    "Caxias, cidade ocupada pelos balaios durante a revolta."
   ],
   "gab": "E",
-  "com": "O Museu Memorial da Balaiada fica em Caxias (2004), com estátuas de Raimundo Gomes, Balaio e Negro Cosme (UEMA, 2019)."
+  "com": "O Museu Memorial da Balaiada fica em Caxias (2004), com estátuas de Raimundo Gomes, Balaio e Negro Cosme (UEMA, 2019).",
+  "tema": "História"
  },
  {
   "id": "GH4-20",
@@ -621,7 +668,8 @@
    "foi ocupada por tropas holandesas, que ali instalaram engenhos de açúcar."
   ],
   "gab": "A",
-  "com": "Fontes da UEMA (2019) registram a modernização de Caxias na Primeira República, com códigos de posturas que buscavam disciplinar os comportamentos. A cidade teve fábrica têxtil e foi a segunda da província na Balaiada."
+  "com": "Fontes da UEMA (2019) registram a modernização de Caxias na Primeira República, com códigos de posturas que buscavam disciplinar os comportamentos. A cidade teve fábrica têxtil e foi a segunda da província na Balaiada.",
+  "tema": "História"
  },
  {
   "id": "GH4-21",
@@ -634,7 +682,8 @@
    "dispensam o apoio do Estado, pois as terras tradicionais já foram titularizadas em sua totalidade, segundo o Censo agropecuário."
   ],
   "gab": "C",
-  "com": "Bernat, Ferreira e Sousa (2019): o MOQUIBOM liderou ocupações do INCRA-MA, depois somadas a sem-terra, indígenas, ribeirinhos e quebradeiras de coco, acionando o paradigma do Bem-Viver."
+  "com": "Bernat, Ferreira e Sousa (2019): o MOQUIBOM liderou ocupações do INCRA-MA, depois somadas a sem-terra, indígenas, ribeirinhos e quebradeiras de coco, acionando o paradigma do Bem-Viver.",
+  "tema": "História"
  },
  {
   "id": "GH4-22",
@@ -647,7 +696,8 @@
    "pela redemocratização completa, com eleições diretas para presidente em 1989."
   ],
   "gab": "A",
-  "com": "Abrantes e Santos (2021): em 1979, a Lei de Anistia e a reorganização da UNE (31º Congresso, em Salvador) marcaram a abertura; em São Luís, os protestos ocorreram de 14 a 24 de setembro."
+  "com": "Abrantes e Santos (2021): em 1979, a Lei de Anistia e a reorganização da UNE (31º Congresso, em Salvador) marcaram a abertura; em São Luís, os protestos ocorreram de 14 a 24 de setembro.",
+  "tema": "História"
  },
  {
   "id": "GH4-23",
@@ -660,7 +710,8 @@
    "a produção do açúcar e a coleta das “drogas do sertão”."
   ],
   "gab": "D",
-  "com": "Questão adaptada da SEAPS-MA 2009 (FCC). A pecuária entrou pelo médio Parnaíba no século XVIII e o algodão dinamizou a economia da Companhia Geral; o arroz acompanhou o ciclo exportador. Açúcar e borracha tiveram papel menor na ocupação."
+  "com": "Questão adaptada da SEAPS-MA 2009 (FCC). A pecuária entrou pelo médio Parnaíba no século XVIII e o algodão dinamizou a economia da Companhia Geral; o arroz acompanhou o ciclo exportador. Açúcar e borracha tiveram papel menor na ocupação.",
+  "tema": "História"
  },
  {
   "id": "GH4-26",
@@ -673,6 +724,7 @@
    "a dança em pares, “agarradinha”, as radiolas e bandas como a Tribo de Jah."
   ],
   "gab": "E",
-  "com": "Marcas do reggae maranhense (UEMA, 2019; Parecer do Senado nº 105/2023): dança “agarradinha”, radiolas e a banda Tribo de Jah (desde 1986). As demais alternativas descrevem o Tambor de Crioula, o Bumba meu boi, o Tambor de Mina e o ciclo junino."
+  "com": "Marcas do reggae maranhense (UEMA, 2019; Parecer do Senado nº 105/2023): dança “agarradinha”, radiolas e a banda Tribo de Jah (desde 1986). As demais alternativas descrevem o Tambor de Crioula, o Bumba meu boi, o Tambor de Mina e o ciclo junino.",
+  "tema": "História"
  }
 ]
