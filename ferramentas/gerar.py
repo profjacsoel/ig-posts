@@ -19,7 +19,7 @@ LEG = {
  'geo_video': ("Siga @profjacsoel para o gabarito comentado.\n\nGeografia e História do Maranhão: você tem 15 segundos!\nComente a letra da sua resposta aqui embaixo.\n\n"
                "#concursounificadoma #geografiadomaranhão #historiadomaranhão #concursosma #profjacsoel"),
 }
-AREA = {'pt_feed': 'PORTUGUÊS', 'pt_video': 'PORTUGUÊS', 'geo_video': 'GEOGRAFIA DO MARANHÃO'}
+AREA = {'pt_feed': 'PORTUGUÊS', 'pt_video': 'PORTUGUÊS', 'geo_video': 'GEOGRAFIA E HISTÓRIA DO MARANHÃO'}
 
 def hoje():
     fuso = datetime.timezone(datetime.timedelta(hours=-3))

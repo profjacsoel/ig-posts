@@ -145,6 +145,14 @@ def get(name, fn):
     if name not in CACHE: CACHE[name] = fn()
     return CACHE[name]
 
+def area_el(sz):
+    """Texto da area, reduzido se passar da largura da tela."""
+    while sz > 30:
+        el = text_el(AREA, pop(sz), (255, 214, 90))
+        if el.width <= 980: return el
+        sz -= 2
+    return text_el(AREA, pop(30), (255, 214, 90))
+
 def layout():
     """Escolhe tamanhos de fonte para o enunciado e as alternativas caberem na tela."""
     def calc():
@@ -192,13 +200,13 @@ def frame_for(scene, t):
         paste_el(fr, get('ha', lambda: tag_el('ATENÇÃO, CONCURSEIRO!', size=60)), 540, 250, t, 0.0, dur=0.25, rise=30)
         paste_el(fr, get('hb', lambda: text_el('QUESTÃO', anton(300), pad=40)), 540, 450, t, 0.1, dur=0.3, rise=0)
         paste_el(fr, get('hc', lambda: text_el('RELÂMPAGO', anton(215), gold=True, pad=50)), 540, 770, t, 0.25, dur=0.3, rise=0)
-        paste_el(fr, get('hd', lambda: text_el(AREA, pop(56), (255, 214, 90))), 540, 1090, t, 0.5, dur=0.3, rise=30)
+        paste_el(fr, get('hd', lambda: area_el(56)), 540, 1090, t, 0.5, dur=0.3, rise=30)
         paste_el(fr, get('he', lambda: text_el('você tem 15 segundos', pop(52))), 540, 1200, t, 0.7, dur=0.3, rise=30)
         paste_el(fr, figure_el(t, 'scratch', 0.6), 540, 1370, t, 0.4, dur=0.3)
     elif scene == 's4':
         L = layout()
         paste_el(fr, get('s4tag', lambda: tag_el('QUESTÃO DE CONCURSO', size=48)), 540, 90, t, 0.0, dur=0.3, rise=30)
-        paste_el(fr, get('s4a', lambda: text_el(AREA, pop(50), (255, 214, 90))), 540, 190, t, 0.1, dur=0.3, rise=30)
+        paste_el(fr, get('s4a', lambda: area_el(50)), 540, 190, t, 0.1, dur=0.3, rise=30)
         def mk_panel():
             pn = Image.new('RGBA', (980, L['ph']), (0, 0, 0, 0))
             dd = ImageDraw.Draw(pn)
