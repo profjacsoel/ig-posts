@@ -1,0 +1,678 @@
+[
+ {
+  "id": "GH1-01",
+  "enun": "A ocupação do território maranhense resultou de diferentes frentes de povoamento. Uma delas partiu do Golfão Maranhense e avançou pelos vales fluviais; outra entrou pelo médio vale do Parnaíba e se dirigiu ao cerrado. Considerando essas frentes, é correto afirmar que a frente pastoril",
+  "alts": [
+   "precedeu a frente litorânea e fundou Alcântara e Cururupu, núcleos que se formaram a partir do contato dos criadores com a costa.",
+   "partiu do Golfão Maranhense com portugueses, indígenas e jesuítas, seguindo rios como o Mearim, e dispensou a mão de obra indígena.",
+   "foi financiada pela Companhia Geral do Grão-Pará e Maranhão no século XIX e ocupou simultaneamente o litoral e o sul do estado.",
+   "originou-se de criadores que desceram o Tocantins a partir de Goiás e fundaram São Luís, no início da colonização francesa.",
+   "entrou pelo médio Parnaíba no século XVIII, trazida por criadores nordestinos, em meio a conflitos com os indígenas."
+  ],
+  "gab": "E",
+  "com": "A frente litorânea, formada por portugueses, indígenas e jesuítas, partiu do Golfão e seguiu rios como o Mearim, originando núcleos como Alcântara e Cururupu. A pastoril veio depois, pelo médio Parnaíba, no século XVIII, rumo ao cerrado (Pastos Bons), com criadores de várias capitanias do Nordeste e conflitos com indígenas (IMESC). Inverter a cronologia, atribuir a fundação de São Luís aos criadores de gado ou ligar a ocupação à Companhia do século XVIII contraria o texto."
+ },
+ {
+  "id": "GH1-05",
+  "enun": "A Mata dos Cocais ocupa a porção leste do Maranhão, próxima ao limite com o Piauí, e está associada ao extrativismo do babaçu. Do ponto de vista fitogeográfico, essa formação é caracterizada como",
+  "alts": [
+   "uma zona de transição entre os domínios amazônico, da caatinga e do cerrado, com predomínio de palmeiras como o babaçu.",
+   "uma floresta densa de terra firme, equivalente ao núcleo da Floresta Amazônica e restrita ao noroeste do estado.",
+   "uma área de manguezal, sujeita às oscilações diárias da maré e localizada na foz dos rios do Golfão Maranhense.",
+   "uma formação exclusivamente litorânea, associada às dunas e às lagoas dos Lençóis Maranhenses e ao clima úmido.",
+   "uma vegetação de clima temperado, com araucárias e campos de altitude, presente nas chapadas do sul do estado."
+  ],
+  "gab": "A",
+  "com": "A Mata dos Cocais é, segundo o IMESC, zona de transição entre Amazônia, Caatinga e Cerrado, com palmeiras como o babaçu. Floresta densa de terra firme, mangue, dunas e vegetação de clima temperado descrevem outras formações e não correspondem a ela."
+ },
+ {
+  "id": "GH1-06",
+  "enun": "A bacia hidrográfica do rio Mearim está totalmente inserida no território maranhense e é uma das mais importantes do estado. A respeito dessa bacia, é correto afirmar que ela",
+  "alts": [
+   "é de domínio estadual e integra, com os rios Pindaré e Grajaú, o sistema que deságua na Baía de São Marcos.",
+   "é de domínio federal, por servir de divisa entre o Maranhão e o Piauí, e deságua no Delta do Parnaíba.",
+   "tem suas nascentes no Planalto Central goiano, de onde corre para o norte até alcançar o litoral maranhense.",
+   "forma com o rio Munim o sistema que deságua na Baía de São José, na porção leste do Golfão Maranhense.",
+   "ocupa o leste do estado e é a principal bacia de domínio federal, ao lado das bacias do Gurupi e do Tocantins."
+  ],
+  "gab": "A",
+  "com": "O Mearim está inteiramente no Maranhão, o que o torna bacia de domínio estadual, e o sistema Mearim–Pindaré–Grajaú deságua na Baía de São Marcos. As bacias federais do estado são Gurupi, Parnaíba, Tocantins e Ararandeua, e o sistema Itapecuru–Munim deságua na Baía de São José."
+ },
+ {
+  "id": "GH1-08",
+  "enun": "Os Lençóis Maranhenses foram declarados Patrimônio Mundial Natural pela UNESCO em 2024. Do ponto de vista geográfico, esse conjunto caracteriza-se por",
+  "alts": [
+   "um conjunto de chapadas areníticas no sul do estado, com cachoeiras, cânions e vegetação típica do Cerrado.",
+   "uma área de floresta amazônica densa, cortada por rios de águas pretas e por extensas várzeas sazonalmente inundadas.",
+   "um sítio arqueológico com sambaquis e arte rupestre, de origem anterior à ocupação colonial e preservado em cavernas.",
+   "uma extensa planície costeira de dunas intercaladas por lagoas sazonais e perenes, associada à pesca, ao artesanato e ao turismo.",
+   "um deserto de clima árido, sem chuvas ao longo do ano, onde as lagoas se formam apenas por afloramento de aquíferos."
+  ],
+  "gab": "D",
+  "com": "O IMESC descreve os Lençóis como grande planície costeira de dunas com lagoas sazonais e perenes; as lagoas resultam das chuvas do período chuvoso. Não se trata de chapada, floresta densa, sítio arqueológico nem deserto árido."
+ },
+ {
+  "id": "GH1-10",
+  "enun": "Considere a lista dos cinco municípios mais populosos do Maranhão no Censo 2022: São Luís (1.037.775), Imperatriz (273.110), São José de Ribamar (244.579), Timon (174.465) e Caxias (156.973). Sobre esses municípios, é correto afirmar que",
+  "alts": [
+   "apenas São Luís e São José de Ribamar estão na Ilha do Maranhão, e Timon integra a RIDE de Teresina, capital do Piauí.",
+   "todos estão na Ilha do Maranhão, onde a conurbação reúne também Paço do Lumiar e Raposa.",
+   "Timon e Imperatriz fazem divisa com o Tocantins, estado que limita o Maranhão ao sul.",
+   "Caxias é o segundo município mais populoso do estado e sedia a Região Geográfica Intermediária de Imperatriz.",
+   "Imperatriz é capital da Região Geográfica Intermediária de Caxias e a segunda maior do estado em população urbana."
+  ],
+  "gab": "A",
+  "com": "Apenas São Luís e São José de Ribamar estão na Ilha; Imperatriz, Timon e Caxias ficam fora dela, e Timon integra a RIDE de Teresina. Imperatriz, e não Caxias, é a segunda mais populosa, e a Intermediária de Imperatriz tem sede na própria cidade."
+ },
+ {
+  "id": "GH1-17",
+  "enun": "A França Equinocial teve curta duração (1612-1615). O fim dessa experiência colonial está associado",
+  "alts": [
+   "à invasão holandesa, que destruiu o forte de São Luís logo no primeiro ano de existência da colônia.",
+   "à Revolta de Beckman, que expulsou os franceses e os jesuítas e aboliu o estanco da Companhia de Comércio.",
+   "à Balaiada, que tomou a cidade de São Luís e encerrou a presença estrangeira na ilha.",
+   "à vitória portuguesa no combate de Guaxenduba (1614) e à posterior saída dos franceses do Maranhão, em 1615.",
+   "à criação da Companhia Geral do Grão-Pará e Maranhão, que passou a controlar o comércio da capital."
+  ],
+  "gab": "D",
+  "com": "A França Equinocial durou cerca de três anos e terminou com a derrota francesa em Guaxenduba (1614) e a saída em 1615. Os holandeses chegaram só em 1641; Beckman (1684), a Companhia (1755) e a Balaiada (1838) são posteriores."
+ },
+ {
+  "id": "GH1-20",
+  "enun": "No final do século XVIII, o algodão maranhense passou a ser muito valorizado no mercado internacional, e São Luís figurou entre os maiores centros exportadores do Brasil. Contribuiu para essa valorização",
+  "alts": [
+   "a proibição do cultivo de algodão na Índia pelos portugueses, que passaram a controlar o mercado têxtil europeu.",
+   "a construção da Estrada de Ferro Carajás, que facilitou o transporte da produção do interior até o porto da capital.",
+   "a criação da Ferrovia São Luís–Teresina, que ligou o sertão do algodão ao litoral exportador.",
+   "a guerra de independência dos Estados Unidos, que afetou o fornecimento de algodão do sul daquele país à indústria inglesa.",
+   "o fim da escravidão no Maranhão, que reduziu os custos de produção e atraiu investimentos ingleses."
+  ],
+  "gab": "D",
+  "com": "Segundo Nunes Dias, o bloqueio dos portos do sul dos Estados Unidos durante a guerra de independência abriu espaço ao algodão maranhense, com apoio da Companhia Geral. As ferrovias são posteriores (a Carajás é do século XX), e a escravidão só terminou em 1888."
+ },
+ {
+  "id": "GH1-24",
+  "enun": "O estopim da Balaiada ocorreu em 13 de dezembro de 1838, na Vila da Manga. Esse episódio consistiu em",
+  "alts": [
+   "o “Balaio” ser preso e executado em São Luís, em represália à ocupação da cidade de Caxias pelos rebeldes.",
+   "Luís Alves de Lima e Silva assumir o governo da província e determinar o recrutamento de homens livres e pobres.",
+   "os bem-te-vis vencerem as eleições para a Assembleia Provincial e destituírem o presidente da província.",
+   "Negro Cosme proclamar a República em Caxias e liderar a marcha de escravizados quilombolas sobre a capital.",
+   "Raimundo Gomes invadir a cadeia da vila para libertar companheiros recrutados à força, o que deflagrou o levante no interior."
+  ],
+  "gab": "E",
+  "com": "Raimundo Gomes, ligado à Balaiada desde o início, invadiu a cadeia da Vila da Manga em 13 de dezembro de 1838 para libertar companheiros recrutados à força. Lima e Silva só chegou depois, para reprimir; o Balaio (Manuel Francisco dos Anjos Ferreira) e Negro Cosme foram outros líderes do movimento."
+ },
+ {
+  "id": "GH1-25",
+  "enun": "Em setembro de 1979, São Luís viveu a greve da meia passagem, considerada uma das maiores mobilizações populares da história da cidade. Esse movimento",
+  "alts": [
+   "foi organizado pelos donos de empresas de ônibus contra o congelamento das tarifas imposto pelo governo estadual.",
+   "resultou na criação da Universidade Federal do Maranhão, fundada em reconhecimento às reivindicações dos manifestantes.",
+   "reivindicava a independência do Maranhão em relação ao Brasil, no contexto das lutas pela autonomia política regional.",
+   "ocorreu durante a Era Vargas e foi reprimido pelo interventor Paulo Ramos, que governava o estado.",
+   "foi liderado por estudantes, no contexto da abertura política, contra sucessivos aumentos das passagens de ônibus."
+  ],
+  "gab": "E",
+  "com": "Em 1979, ano da Lei de Anistia e da reorganização da UNE, estudantes da UFMA e da FESMA (atual UEMA) lideraram protestos contra os aumentos das"
+ },
+ {
+  "id": "GH1-27",
+  "enun": "Dentre as manifestações da cultura maranhense, destacam-se algumas reconhecidas como patrimônio imaterial do Brasil pelo IPHAN:",
+  "alts": [
+   "o Cacuriá e a Dança do Lelê.",
+   "o Tambor de Crioula e o Bumba meu boi.",
+   "a Renda de Bilro e o Reggae maranhense.",
+   "a Marujada e o Maculelê, ambos da tradição afro-maranhense.",
+   "a Cavalhada e a Festa Junina, celebradas em todo o estado."
+  ],
+  "gab": "B",
+  "com": "Questão adaptada do TJMA 2019. O Tambor de Crioula foi registrado em 2007 (Formas de Expressão) e o Bumba meu boi em 2011 (Celebrações). O reggae é reconhecido por lei federal (Capital Nacional do Reggae), e não por registro do IPHAN; as demais manifestações citadas não constam como registros do IPHAN no Maranhão."
+ },
+ {
+  "id": "GH1-28",
+  "enun": "O Centro Histórico de São Luís foi inscrito pela UNESCO na lista do Patrimônio Mundial em 1997. O principal elemento que justifica esse reconhecimento é",
+  "alts": [
+   "o conjunto de dunas e lagoas localizado no interior da cidade, que forma uma paisagem natural única e protegida por lei estadual.",
+   "a presença de pirâmides e templos indígenas pré-colombianos, preservados no entorno da Praia Grande e do Porto do Itaqui.",
+   "o conjunto de edificações coloniais, com sobrados de fachadas de azulejos portugueses no traçado urbano de origem portuguesa.",
+   "as fortificações holandesas preservadas integralmente desde 1641, ano da ocupação da cidade, que marcam o traçado atual do bairro.",
+   "o conjunto de edifícios modernistas construídos na década de 1950, em torno do Porto do Itaqui."
+  ],
+  "gab": "C",
+  "com": "O IPHAN destaca o conjunto de edificações no traçado de cidade colonial portuguesa, com sobrados e azulejos. Dunas e lagoas são dos Lençóis, a ocupação holandesa foi breve (1641–1644) e o centro histórico não tem pirâmides nem arquitetura modernista como elemento central."
+ },
+ {
+  "id": "GH2-02",
+  "enun": "O Maranhão detém a maior faixa contínua de manguezais do Brasil, cerca de 505 mil hectares. Em relação à proteção legal desse ecossistema, o Código Florestal (Lei nº 12.651/2012) estabelece que os manguezais são",
+  "alts": [
+   "áreas de preservação somente quando situados em terras indígenas ou em unidades de conservação de proteção integral.",
+   "Áreas de Preservação Permanente em toda a sua extensão.",
+   "zonas de expansão urbana prioritária nos municípios costeiros, desde que respeitado o limite de 30 metros da linha de preamar.",
+   "Reserva Legal obrigatória apenas nos imóveis rurais localizados na Amazônia Legal, em percentual definido por bioma.",
+   "áreas de uso livre, desde que o proprietário comprove a regularidade da posse e o pagamento do imposto territorial."
+  ],
+  "gab": "B",
+  "com": "O art. 4º, VII, define como APP “os manguezais, em toda a sua extensão”, independentemente de estarem em terras indígenas, unidades de conservação ou imóveis da Amazônia Legal. Mesmo assim, sofrem com urbanização, poluição e pesca predatória."
+ },
+ {
+  "id": "GH2-03",
+  "enun": "O clima maranhense é marcado por forte sazonalidade das chuvas, com período chuvoso concentrado de janeiro a abril. Entre os sistemas atmosféricos responsáveis por esse período, destaca-se",
+  "alts": [
+   "a Zona de Convergência Intertropical (ZCIT), cinturão de nuvens formado pelo encontro dos ventos alísios na faixa equatorial.",
+   "a Massa Tropical Continental, que provoca chuvas constantes durante todo o ano em todo o território estadual.",
+   "a corrente marinha de Humboldt, que esfria o litoral maranhense e favorece a formação de nuvens de chuva.",
+   "a Massa Polar Atlântica, cuja penetração periódica provoca geadas no sul do estado e chuvas intensas no litoral.",
+   "o fenômeno La Niña, que torna o clima semiárido em todo o território e reduz as chuvas do período chuvoso."
+  ],
+  "gab": "A",
+  "com": "O IMESC aponta a ZCIT, com apoio da massa Equatorial Continental no noroeste, como responsável pela distribuição das chuvas. A La Niña, ao contrário do que diz o enunciado errado, tende a aumentar as chuvas; Humboldt é corrente do Pacífico, e geadas não são típicas do estado."
+ },
+ {
+  "id": "GH2-06",
+  "enun": "O Maranhão tem 15 regiões hidrográficas. Quatro delas são de domínio federal, porque seus rios atravessam ou dividem mais de um estado. São elas as bacias dos rios",
+  "alts": [
+   "Mearim, Itapecuru, Pindaré e Munim.",
+   "Turiaçu, Preguiças, Periá e Grajaú.",
+   "Gurupi, Mearim, Itapecuru e Parnaíba.",
+   "Gurupi, Parnaíba, Tocantins e Ararandeua.",
+   "Mearim, Parnaíba, Pindaré e Tocantins."
+  ],
+  "gab": "D",
+  "com": "As federais são Gurupi, Parnaíba, Tocantins e Ararandeua; as 11 estaduais incluem Mearim, Itapecuru, Pindaré, Munim, Turiaçu e Preguiças. O Mearim, inteiramente no estado, é estadual."
+ },
+ {
+  "id": "GH2-08",
+  "enun": "Imperatriz, segunda cidade mais populosa do Maranhão, teve crescimento acelerado a partir da segunda metade do século XX. Esse crescimento está ligado principalmente",
+  "alts": [
+   "à construção da rodovia Belém–Brasília (BR-010), que tirou a cidade do isolamento e a integrou aos fluxos regionais.",
+   "à descoberta de petróleo no rio Tocantins, que atraiu empresas e trabalhadores de todo o Nordeste.",
+   "à instalação da sede do governo estadual na cidade, em substituição a São Luís, na década de 1950.",
+   "à produção de algodão para exportação no século XVIII, que formou uma elite agroexportadora local.",
+   "à fundação de uma colônia francesa no século XVII, que deu origem ao núcleo urbano e ao porto fluvial."
+  ],
+  "gab": "A",
+  "com": "Segundo o IBGE, a Belém–Brasília (iniciada em 1958) tirou Imperatriz do isolamento. A povoação nasceu em 1852, como Colônia Militar de Santa Tereza do Tocantins, e hoje abriga o polo de celulose da Suzano."
+ },
+ {
+  "id": "GH2-09",
+  "enun": "Balsas, no sul do Maranhão, é apontada pelo IMESC como o foco mais recente de atração populacional do estado. Esse processo relaciona-se",
+  "alts": [
+   "à modernização e à mecanização das lavouras de soja, milho e arroz, associadas à chegada de migrantes vindos do Sul do país.",
+   "à exploração de petróleo em alto-mar, que atraiu trabalhadores do Pará e do Piauí para o sul do estado.",
+   "à instalação do Centro de Lançamento de Alcântara, cuja base logística foi transferida para o município.",
+   "à expansão da pesca artesanal nos manguezais, que formou o maior polo pesqueiro do interior do Nordeste.",
+   "ao turismo nos Lençóis Maranhenses, cuja entrada principal se localiza no município e atrai investidores."
+  ],
+  "gab": "A",
+  "com": "O IMESC liga o crescimento de Balsas ao agronegócio e à migração de sulistas. O município lidera soja e milho, e é o maior produtor de milho do"
+ },
+ {
+  "id": "GH2-13",
+  "enun": "O Código Florestal (Lei nº 12.651/2012) define a Amazônia Legal para fins de planejamento e de gestão ambiental. No caso do Maranhão, a lei inclui na Amazônia Legal",
+  "alts": [
+   "todo o território do estado, inclusive o litoral leste e a Mata dos Cocais.",
+   "a porção do estado situada a oeste do meridiano de 44° O.",
+   "somente os municípios que fazem divisa com o Pará, independentemente da longitude.",
+   "a porção do estado situada ao sul do paralelo de 13° S, no Cerrado.",
+   "nenhuma área do Maranhão, que integra apenas a região Nordeste."
+  ],
+  "gab": "B",
+  "com": "O art. 3º, I, inclui o Maranhão na Amazônia Legal na porção a oeste do meridiano de 44° O. Isso não significa que todo o estado seja amazônico: o Cerrado ocupa 64,15% do território."
+ },
+ {
+  "id": "GH2-14",
+  "enun": "No século XVII, São Luís esteve sob domínio holandês. Sobre esse episódio, é correto afirmar que",
+  "alts": [
+   "os holandeses fundaram São Luís e a governaram por mais de um século, sob a mesma bandeira da França Equinocial.",
+   "a ocupação holandesa ocorreu antes da chegada dos franceses, que a substituíram em 1612 após a vitória em Guaxenduba.",
+   "os holandeses foram expulsos pelos franceses, que reconquistaram a ilha e restabeleceram a França Equinocial.",
+   "a presença holandesa resultou na fundação da Companhia Geral do Grão-Pará e Maranhão, no mesmo período.",
+   "os holandeses ocuparam a cidade em 1641 e foram expulsos cerca de três anos depois, consolidando-se a colonização portuguesa."
+  ],
+  "gab": "E",
+  "com": "O IBGE e o IMESC registram a ocupação em 1641 e a expulsão cerca de três anos depois (1644, ou 1645 na fonte do IBGE). A fundação foi francesa, em 1612, e a Companhia Geral só surgiu em 1755."
+ },
+ {
+  "id": "GH2-18",
+  "enun": "Em setembro de 1831, após a notícia da abdicação de D. Pedro I, “tropa e povo” insurgiram-se em São Luís e exigiram o desarmamento e a expulsão de dezenas de portugueses. Esse movimento ficou conhecido como",
+  "alts": [
+   "Cabanagem.",
+   "Setembrada.",
+   "Sabinada.",
+   "Balaiada.",
+   "Revolta de Beckman."
+  ],
+  "gab": "B",
+  "com": "A Setembrada (1831–1832) dirigiu-se contra o “partido lusitano recolonizador” (GALVES, 2021). A Cabanagem ocorreu no Grão-Pará, a Sabinada na Bahia, a Balaiada em 1838–1841 e Beckman em 1684."
+ },
+ {
+  "id": "GH2-25",
+  "enun": "A Lei federal nº 14.668, de 2023, reconheceu",
+  "alts": [
+   "os Lençóis Maranhenses como parque nacional.",
+   "São Luís como Capital Nacional do Reggae.",
+   "o Bumba meu boi como Patrimônio da Humanidade.",
+   "Alcântara como Cidade Monumento Nacional.",
+   "o Tambor de Crioula como patrimônio imaterial do Brasil."
+  ],
+  "gab": "B",
+  "com": "A lei concede a São Luís o título de Capital Nacional do Reggae (PL nº 81/2020). O reggae chegou nos anos 1970, com dança “agarradinho” e radiolas, e a cidade tem um Museu do Reggae. Os demais reconhecimentos têm outras bases legais."
+ },
+ {
+  "id": "GH2-28",
+  "enun": "O Decreto nº 3.551/2000 instituiu o Registro de Bens Culturais de Natureza Imaterial em quatro livros: Saberes, Celebrações, Formas de Expressão e Lugares. Assim, o Bumba meu boi e o Tambor de Crioula foram inscritos, respectivamente, nos livros",
+  "alts": [
+   "das Formas de Expressão e das Celebrações.",
+   "dos Lugares e dos Saberes.",
+   "dos Saberes e dos Lugares.",
+   "das Celebrações e dos Lugares.",
+   "das Celebrações e das Formas de Expressão."
+  ],
+  "gab": "E",
+  "com": "O Complexo Cultural do Bumba meu boi foi inscrito no Livro das Celebrações (2011); o Tambor de Crioula, no Livro das Formas de Expressão (2007). Os bens imateriais são registrados; os materiais, tombados."
+ },
+ {
+  "id": "GH3-03",
+  "enun": "Em 2017, o IBGE reorganizou a divisão regional do Brasil. As cinco Regiões Geográficas Intermediárias do Maranhão são",
+  "alts": [
+   "Norte, Sul, Leste, Oeste e Centro Maranhense.",
+   "São Luís, Alcântara, Caxias, Carolina e Pastos Bons.",
+   "São Luís, Santa Inês–Bacabal, Caxias, Presidente Dutra e Imperatriz.",
+   "São Luís, Imperatriz, Balsas, Timon e Codó.",
+   "Metropolitana, Cocais, Gerais de Balsas, Pindaré e Lençóis."
+  ],
+  "gab": "C",
+  "com": "A divisão de 2017 tem cinco Intermediárias: São Luís, Santa Inês–Bacabal, Caxias, Presidente Dutra e Imperatriz. Norte, Sul, Leste, Oeste e Centro são as mesorregiões de 1990, e a última lista mistura nomes das Regiões de Desenvolvimento do IMESC."
+ },
+ {
+  "id": "GH3-08",
+  "enun": "O Movimento Interestadual das Quebradeiras de Coco Babaçu (MIQCB) e sua luta pelo “Babaçu Livre” dizem respeito ao esforço",
+  "alts": [
+   "de populações tradicionais para comercializar a produção livre de barreiras fiscais e sanitárias.",
+   "de grupos de ambientalistas para controlar as atividades extrativistas do coco no ecossistema da Mata dos Cocais.",
+   "de mulheres extrativistas para garantir seu livre acesso aos babaçuais e a proteção contra a derrubada das palmeiras.",
+   "de trabalhadoras contratadas por grandes fazendas para exigir melhores condições de plantio e colheita.",
+   "que resultou em lei federal que regulamentou a atividade das quebradeiras como trabalho autônomo e protegido."
+  ],
+  "gab": "C",
+  "com": "Questão adaptada do DPE-MA 2026. O “Babaçu Livre” é a luta das quebradeiras pelo livre acesso aos babaçuais, inclusive em propriedades privadas, e pela proteção das palmeiras; há leis municipais nesse sentido, e não lei federal."
+ },
+ {
+  "id": "GH3-14",
+  "enun": "O tráfico de africanos para o Estado do Maranhão no século XVII apresentou características próprias, entre as quais",
+  "alts": [
+   "o controle do tráfico pelos franceses até o século XIX, com sede na Ilha do Maranhão e rotas diretas para as Antilhas francesas.",
+   "a proibição total do tráfico pela Coroa desde 1612, o que limitou a mão de obra africana.",
+   "a origem exclusiva dos escravizados em Moçambique, trazidos pela rota do Cabo.",
+   "um volume de escravizados superior ao de todas as outras capitanias juntas.",
+   "a ligação com a Guiné e a Costa da Mina, e não com Angola, em volume bem menor que o da Bahia e de Pernambuco."
+  ],
+  "gab": "E",
+  "com": "Chambouleyron (2006): o “Atlântico equatorial” ligava o Maranhão à Guiné e à Costa da Mina; o volume provavelmente não passou de 1.500 escravizados entre os anos 1670 e o início do século XVIII."
+ },
+ {
+  "id": "GH3-15",
+  "enun": "Durante a atuação da Companhia Geral de Comércio do Grão-Pará e Maranhão (1755–1778), São Luís passou a figurar entre os maiores centros exportadores do Brasil. Os principais produtos exportados nesse período foram",
+  "alts": [
+   "soja, milho e alumina.",
+   "algodão, arroz e couros curtidos (atanados).",
+   "açúcar e tabaco, exclusivamente.",
+   "café, borracha e cacau.",
+   "ouro, diamantes e prata."
+  ],
+  "gab": "B",
+  "com": "Segundo Nunes Dias, as exportações de São Luís para Lisboa destacavam algodão, arroz e atanados; São Luís foi o 4º centro exportador de algodão e arroz do Brasil (IBGE). Soja e alumina são exportações atuais."
+ },
+ {
+  "id": "GH3-18",
+  "enun": "Negro Cosme, um dos personagens da Balaiada, destacou-se por",
+  "alts": [
+   "presidir a província do Maranhão durante a repressão ao movimento.",
+   "comandar as tropas imperiais na repressão, antes de receber o título de Duque de Caxias.",
+   "ser o redator do jornal Bem-te-vi, ligado aos liberais da província.",
+   "liderar a Setembrada em São Luís, contra o partido lusitano.",
+   "chefiar milhares de escravizados aquilombados que se juntaram à revolta."
+  ],
+  "gab": "E",
+  "com": "Cosme Bento das Chagas, o Negro Cosme, chefiou milhares de escravizados quilombolas (UEMA, 2019). A repressão foi comandada por Lima e Silva."
+ },
+ {
+  "id": "GH3-19",
+  "enun": "Na Primeira República, o tricentenário de São Luís, comemorado em 1912, teve significado especial porque",
+  "alts": [
+   "marcou a fundação da Academia Brasileira de Letras em São Luís, com os intelectuais do Grupo Maranhense.",
+   "foi o primeiro gesto público a atribuir aos franceses a paternidade da cidade, alinhado às concepções republicanas.",
+   "foi organizado pela Companhia Geral do Grão-Pará e Maranhão, para celebrar o monopólio comercial.",
+   "coincidiu com a abolição da escravidão no estado, ocorrida com a Lei Áurea.",
+   "celebrou a expulsão dos holandeses da cidade e a retomada do controle português."
+  ],
+  "gab": "B",
+  "com": "Sousa (2019): as Exposições Estaduais de 1912 foram o primeiro gesto público a conferir aos franceses a paternidade da cidade, alinhado às concepções republicanas."
+ },
+ {
+  "id": "GH3-20",
+  "enun": "O interventor Paulo Ramos (1936–1945) governou o Maranhão durante a Era Vargas. Sua administração caracterizou-se por",
+  "alts": [
+   "instalar a Alumar e a Estrada de Ferro Carajás, em parceria com o governo federal.",
+   "promover a privatização de terras públicas, por meio da Lei de Terras de 1969.",
+   "reformas administrativas e urbanísticas em São Luís, alinhadas ao desenvolvimentismo do Estado Novo.",
+   "proclamar a independência do Maranhão e romper com o governo central.",
+   "liderar a Balaiada contra o governo imperial, ao lado de Raimundo Gomes."
+  ],
+  "gab": "C",
+  "com": "Costa (in BERNAT et al., 2019): Paulo Ramos promoveu reformas administrativas e urbanísticas em São Luís, alinhadas ao varguismo. A Lei de Terras é de 1969 e os grandes projetos, dos anos 1970–1980."
+ },
+ {
+  "id": "GH3-21",
+  "enun": "A população de São Luís passou de 158.292 habitantes, em 1960, para 426.197, em 1979. Esse crescimento está associado principalmente",
+  "alts": [
+   "à chegada de imigrantes europeus em massa, atraídos pela industrialização do Porto do Itaqui.",
+   "à redução da natalidade na capital, que elevou a proporção de idosos entre os moradores.",
+   "à expansão da cultura do algodão no século XX, que atraiu trabalhadores para a Ilha.",
+   "ao êxodo rural e às transformações do período, como os grandes projetos e os conflitos fundiários no interior.",
+   "à transferência da capital do Brasil para São Luís, na década de 1960."
+  ],
+  "gab": "D",
+  "com": "Abrantes e Santos (2021) associam a urbanização acelerada ao êxodo rural, num período de conflitos agrários (Lei de Terras de 1969) e de grandes projetos. A população quase triplicou (cerca de 169%)."
+ },
+ {
+  "id": "GH3-24",
+  "enun": "O Projeto Reviver (1987), em São Luís, teve como objetivo",
+  "alts": [
+   "demolir os sobrados coloniais para dar lugar a avenidas e ao acesso rodoviário ao Porto do Itaqui, em um plano de modernização urbana.",
+   "construir novos bairros residenciais na zona rural da Ilha do Maranhão, para abrigar os moradores removidos do Centro Histórico.",
+   "transferir a sede do governo estadual para Imperatriz, no sul do estado, e instalar ali os órgãos da administração direta.",
+   "restaurar casarões e redes de serviços do Centro Histórico, dando continuidade ao Projeto Praia Grande (1981).",
+   "recuperar as dunas dos Lençóis Maranhenses, ameaçadas pelo turismo, e criar um parque estadual na região de Barreirinhas."
+  ],
+  "gab": "D",
+  "com": "IPHAN-MA: o Projeto Praia Grande (1981) foi pioneiro e consolidou-se com o Projeto Reviver (1987), que restaurou casarões com base no álbum fotográfico de Gaudêncio Cunha (1908). O Centro Histórico é Patrimônio Mundial desde 1997."
+ },
+ {
+  "id": "GH3-25",
+  "enun": "Aluísio Azevedo, Artur Azevedo, Coelho Neto e Graça Aranha têm em comum o fato de",
+  "alts": [
+   "terem liderado a Balaiada, ao lado de Raimundo Gomes e do Balaio.",
+   "serem patronos de cadeiras da Academia, sem terem sido fundadores.",
+   "terem sido governadores do Maranhão na Primeira República.",
+   "serem maranhenses fundadores da Academia Brasileira de Letras.",
+   "terem fundado o Tambor de Crioula, registrado em 2007."
+  ],
+  "gab": "D",
+  "com": "Edições Câmara (Imortais): Coelho Neto (cadeira 2), Aluísio Azevedo (4), Artur Azevedo (29) e Graça Aranha (38) são maranhenses fundadores da ABL. Gonçalves Dias e Joaquim Serra são patronos."
+ },
+ {
+  "id": "GH3-26",
+  "enun": "O IPHAN atua no Maranhão desde 1976. Entre os bens materiais protegidos no estado, destaca-se a Casa das Minas, tombada em 2002, que é",
+  "alts": [
+   "um terreiro de Tambor de Mina de tradição jeje, dos primeiros tombados no Brasil.",
+   "uma igreja jesuíta do século XVII, construída em Alcântara com recursos da Companhia de Jesus e depois transformada em museu.",
+   "a antiga sede da Companhia Geral do Grão-Pará e Maranhão, na Praia Grande, hoje ocupada por um centro de cultura popular.",
+   "um museu dedicado ao reggae, no centro de São Luís, inaugurado depois da Lei nº 14.668/2023 com acervo de radiolas.",
+   "uma fortaleza francesa construída em 1612 na Ilha do Maranhão, preservada pelo IPHAN como monumento militar."
+  ],
+  "gab": "A",
+  "com": "A Casa das Minas (jeje, Rua de São Pantaleão) foi tombada em 2002, o terceiro terreiro tombado do país (UEMA, 2019). Seu vodum de referência é Zomadonu."
+ },
+ {
+  "id": "GH3-27",
+  "enun": "O Censo 2022 mostrou que o Maranhão tem o maior número de localidades quilombolas do país. Alcântara e Itapecuru Mirim destacam-se porque",
+  "alts": [
+   "não possuem nenhuma comunidade quilombola reconhecida pelo IBGE, pois sua população é predominantemente de origem europeia e indígena.",
+   "são os municípios com mais localidades quilombolas e estão entre os de maior população quilombola.",
+   "abrigam a maior população indígena do estado, na Terra Indígena Arariboia, e por isso aparecem no Censo como municípios indígenas.",
+   "são os municípios mais urbanizados do Maranhão, depois de São Luís, e concentram as maiores indústrias de transformação do estado.",
+   "são os únicos municípios com territórios quilombolas titulados pela União."
+  ],
+  "gab": "B",
+  "com": "IBGE (Censo 2022): Alcântara (122 localidades) e Itapecuru Mirim (121) lideram, e também têm as maiores populações quilombolas (15.608 e 14.511)."
+ },
+ {
+  "id": "GH4-01",
+  "enun": "O Maranhão situa-se entre as latitudes de 01°01’ e 10°21’ Sul e as longitudes de 41°48’ e 48°40’ Oeste. Seus limites são:",
+  "alts": [
+   "o Oceano Atlântico ao norte, o Piauí a leste, o Tocantins ao sul e o Pará a oeste.",
+   "o Oceano Atlântico ao norte, o Ceará a leste, a Bahia ao sul e o Pará a oeste.",
+   "o Oceano Atlântico a leste, o Piauí ao norte, o Tocantins a oeste e o Pará ao sul.",
+   "o Oceano Atlântico ao norte, o Pará a leste, o Tocantins a oeste e o Piauí ao sul.",
+   "o Oceano Atlântico ao norte, o Piauí a oeste, o Pará a leste e o Tocantins ao sul."
+  ],
+  "gab": "A",
+  "com": "O IMESC (2025a) registra a divisa com o Piauí a leste, o Pará a oeste, o Tocantins ao sul e o Oceano Atlântico ao norte. A área oficial é de 329.651,463 km², com 217 municípios."
+ },
+ {
+  "id": "GH4-02",
+  "enun": "Na proposta de regionalização do IMESC, cada uma das 22 Regiões de Desenvolvimento possui um município-polo. Os critérios considerados na escolha desses polos incluem",
+  "alts": [
+   "apenas o PIB e a população, dispensadas as ligações viárias e a posição geográfica.",
+   "exclusivamente a extensão territorial e o número de hospitais públicos em cada município.",
+   "somente a presença de universidades federais e de portos de exportação.",
+   "a coincidência com as mesorregiões de 1990 e com os limites das terras indígenas.",
+   "PIB, população, ligação viária, estrutura urbana, presença de órgãos públicos e posição geográfica."
+  ],
+  "gab": "E",
+  "com": "O IMESC (2020) escolheu os polos por PIB, população, ligação viária, estrutura urbana, presença de órgãos públicos e posição geográfica, considerando ainda a REGIC, as identidades históricas e culturais e as formas de relevo."
+ },
+ {
+  "id": "GH4-07",
+  "enun": "O Maranhão possui dez municípios com mais de 100 mil habitantes (Censo 2022). Estão entre eles",
+  "alts": [
+   "Barreirinhas, Alcântara, Cururupu e Carolina.",
+   "Pedreiras, Viana, Pinheiro e Santa Inês.",
+   "Chapadinha, Presidente Dutra, Coroatá e Grajaú.",
+   "Pastos Bons, Itapecuru Mirim, Zé Doca e Lago da Pedra.",
+   "Codó, Açailândia, Bacabal e Balsas."
+  ],
+  "gab": "E",
+  "com": "Os dez: São Luís, Imperatriz, São José de Ribamar, Timon, Caxias, Paço do Lumiar, Codó, Açailândia, Bacabal e Balsas (IBGE, Censo 2022)."
+ },
+ {
+  "id": "GH4-09",
+  "enun": "A silvicultura, que se expande pela bacia do Pindaré e pelo oeste maranhense, consiste principalmente",
+  "alts": [
+   "no plantio de eucalipto, em municípios como Açailândia, Itinga do Maranhão e Grajaú.",
+   "na coleta de coco babaçu em matas nativas, realizada por quebradeiras de coco, sobretudo nos municípios da Baixada Maranhense.",
+   "no plantio de soja em sistema de rotação com o milho, em áreas de chapada do sul do estado, em torno de Balsas e Tasso Fragoso.",
+   "na criação extensiva de búfalos, em campos naturais da Baixada.",
+   "no cultivo de arroz irrigado, em áreas de várzea dos rios Mearim e Pindaré."
+  ],
+  "gab": "A",
+  "com": "O IMESC (2025b): a silvicultura de eucalipto avança, inclusive perto de nascentes; em 2023 a área chegou a 244,6 mil ha, com maiores áreas em Açailândia, Itinga do Maranhão, Grajaú, Bom Jardim e Santa Quitéria. O Polo de celulose de Imperatriz (Suzano) está ligado a essa produção."
+ },
+ {
+  "id": "GH4-10",
+  "enun": "O Maranhão tem a segunda maior população quilombola do país e mais de 57 mil indígenas (IBGE, 2022). Em relação às políticas públicas, o IMESC lista entre as demandas regionais",
+  "alts": [
+   "a transferência de comunidades quilombolas para a periferia das cidades-polo.",
+   "a proibição do extrativismo do babaçu em terras de uso comum.",
+   "a implantação de políticas para comunidades quilombolas e de postos de saúde em territórios quilombolas.",
+   "a extinção das Regiões de Desenvolvimento, substituídas pelas mesorregiões do IBGE.",
+   "a ampliação do monopólio de empresas privadas sobre os territórios tradicionais."
+  ],
+  "gab": "C",
+  "com": "O IMESC (2020) lista políticas públicas para comunidades quilombolas e postos de saúde em territórios quilombolas; na RD das Reentrâncias, as áreas quilombolas aparecem entre as potencialidades."
+ },
+ {
+  "id": "GH4-11",
+  "enun": "A expedição francesa que fundou São Luís partiu da França em março de 1612. Sobre a organização da França Equinocial, é correto afirmar que",
+  "alts": [
+   "os franceses romperam a aliança com os tupinambás logo após a fundação, o que levou à guerra de Guaxenduba.",
+   "em 1º de novembro de 1612, foram decretadas as Leis Fundamentais, que equiparavam os direitos dos indígenas aos dos colonos.",
+   "a colônia durou mais de um século e só terminou com a invasão holandesa de 1641.",
+   "Henrique IV, ainda vivo, governou a colônia diretamente de Paris por meio de um vice-rei.",
+   "os franceses proibiram a presença de capuchinhos na ilha, para evitar conflitos com os colonos."
+  ],
+  "gab": "B",
+  "com": "Viveiros (1945): as Leis Fundamentais (17 ordenações) equiparavam os direitos do índio aos do colono. Os franceses mantiveram aliança com os tupinambás, e a colônia durou cerca de três anos."
+ },
+ {
+  "id": "GH4-12",
+  "enun": "Os capuchinhos franceses deixaram importantes relatos sobre os tupinambás da Ilha do Maranhão. São cronistas da missão francesa",
+  "alts": [
+   "Claude d’Abbeville e Yves d’Évreux.",
+   "Daniel de La Touche e François de Rasilly.",
+   "Antônio Vieira e Gomes Freire de Andrade.",
+   "Jerônimo de Albuquerque e Alexandre de Moura.",
+   "Manuel Beckman e Domingos Gonçalves de Magalhães."
+  ],
+  "gab": "A",
+  "com": "Claude d’Abbeville e Yves d’Évreux foram os cronistas capuchinhos. O livro de Yves d’Évreux teve os exemplares destruídos para não comprometer a aliança franco-espanhola; um exemplar foi redescoberto em 1835 (FERRO, 2021). La Touche e Rasilly foram os fundadores."
+ },
+ {
+  "id": "GH4-13",
+  "enun": "A Revolta de Beckman (1684) teve como consequências imediatas",
+  "alts": [
+   "a criação da Companhia Geral do Grão-Pará e Maranhão e a expulsão definitiva dos colonos da capitania, com confisco de suas terras.",
+   "a proclamação da República no Maranhão e a execução do governador pelos revoltosos, em represália à prisão de seus líderes.",
+   "a abolição da escravidão indígena em todo o Brasil e o retorno dos jesuítas ao governo da capitania, sob proteção da Coroa.",
+   "a expulsão dos jesuítas, a prisão de autoridades e o fim do estanco, seguidas da repressão de Gomes Freire de Andrade.",
+   "a adesão do Maranhão à Independência, com apoio da frota de Cochrane."
+  ],
+  "gab": "D",
+  "com": "Chambouleyron: expulsão dos jesuítas, prisão de autoridades e fim do estanco; Gomes Freire de Andrade executou dois líderes e devolveu aos religiosos suas igrejas. A Companhia Geral foi criada só em 1755."
+ },
+ {
+  "id": "GH4-14",
+  "enun": "Alcântara foi elevada a vila em 1648 e tornou-se o maior centro produtor da província. Sobre a sociedade alcantarense no período colonial e imperial, é correto afirmar que",
+  "alts": [
+   "enriquecida pela produção agrícola baseada em grande número de escravizados, sua elite enviava os filhos para estudar em Coimbra.",
+   "a economia baseava-se na mineração de ouro, e a mão de obra era formada por imigrantes europeus livres.",
+   "a cidade foi abandonada pelas elites após a Independência, que migraram para Caxias.",
+   "a produção era voltada ao mercado interno, sem relação com o comércio atlântico de algodão.",
+   "a elite rejeitou a educação europeia e fundou, em Alcântara, a primeira universidade do Brasil."
+  ],
+  "gab": "A",
+  "com": "IBGE (histórico de Alcântara): engenhos, conventos e grande número de escravizados; as famílias ricas mandavam os filhos estudar em Coimbra. O apogeu veio ao ser elevada a cidade (1836)."
+ },
+ {
+  "id": "GH4-15",
+  "enun": "Codó, no leste maranhense, apresenta uma trajetória histórica marcada por",
+  "alts": [
+   "fundação por franceses da França Equinocial e instalação de uma fábrica de cimento ainda no século XVII, sob a proteção da Coroa.",
+   "muitos escravizados africanos no século XVIII, fábrica de tecidos em 1892 e chegada da ferrovia São Luís–Teresina em 1920.",
+   "ocupação holandesa entre 1641 e 1644 e criação da Companhia Geral de Comércio no século XVIII, que lá instalou seus armazéns.",
+   "colonização alemã e italiana e lavouras de café no século XIX, com forte presença de imigrantes europeus no comércio local.",
+   "isolamento total até a abertura da Belém–Brasília, em 1958, e ausência de indústrias no período."
+  ],
+  "gab": "B",
+  "com": "IBGE: até 1790, levas de escravizados africanos (57% da população); fábrica de tecidos em 1892; trilhos da ferrovia em 1920; imigrantes sírios no comércio. Codó também é referência do Terecô."
+ },
+ {
+  "id": "GH4-16",
+  "enun": "Após a independência, a província do Maranhão passou a ser governada por presidentes de província. Sobre a organização política do período, é correto afirmar que",
+  "alts": [
+   "os presidentes eram eleitos pela população livre da província, e o Conselho de Presidência foi criado pelo Ato Adicional de 1834.",
+   "o governo da província era exercido por uma junta militar, nomeada pela Companhia Geral de Comércio e subordinada ao vice-rei.",
+   "os presidentes eram escolhidos pelos jesuítas, e o Conselho de Presidência era formado por padres.",
+   "os presidentes eram nomeados pelo imperador, e o Conselho de Presidência, eleito, auxiliava o governo até o Ato Adicional de 1834.",
+   "a província era governada por capitães-mores hereditários, e o Conselho foi extinto em 1823."
+  ],
+  "gab": "D",
+  "com": "Galves e Cirino (2021): presidente nomeado pelo imperador (Carta de 20/10/1823); Conselho de Presidência com seis membros eleitos (no Maranhão, de 1825 a 1834), extinto pelo Ato Adicional de 1834."
+ },
+ {
+  "id": "GH4-17",
+  "enun": "O almirante Cochrane teve participação na história do Maranhão após a Independência. Em 1825, ele",
+  "alts": [
+   "liderou a Balaiada contra o governo imperial e proclamou a República em Caxias.",
+   "expulsou os franceses de São Luís e fundou a Companhia Geral de Comércio.",
+   "adiou a posse do presidente nomeado, suspendeu a Constituição e instaurou a Lei Militar na província.",
+   "reprimiu a Setembrada e foi nomeado Duque de Caxias pelo imperador.",
+   "fundou o jornal O Censor Maranhense e defendeu a abolição imediata da escravidão."
+  ],
+  "gab": "C",
+  "com": "Galves e Cirino (2021): em 1825, Cochrane adiou a posse de Pedro José da Costa Barros, suspendeu a Constituição e instaurou a Lei Militar; o redator de O Censor Maranhense foi deportado por criticá-lo."
+ },
+ {
+  "id": "GH4-18",
+  "enun": "A Balaiada atingiu sobretudo a porção oriental da província do Maranhão e estendeu-se a outras províncias. Sobre sua abrangência e repressão, é correto afirmar que",
+  "alts": [
+   "restringiu-se à cidade de São Luís e foi vencida pelos holandeses em 1644, sem alcançar o interior da província do Maranhão.",
+   "alcançou o Piauí e o Ceará e foi reprimida por Lima e Silva, encerrando-se em 1841.",
+   "foi uma revolta colonial que culminou com a expulsão dos jesuítas e o fim do estanco, no governo de Gomes Freire de Andrade.",
+   "alcançou o Pará e o Amazonas e foi reprimida por Cochrane em 1825, com a instauração da Lei Militar na província.",
+   "terminou em 1831, com a abdicação de D. Pedro I e a Setembrada."
+  ],
+  "gab": "B",
+  "com": "A Balaiada (1838–1841) ocorreu no leste do Maranhão, alcançou o Piauí e o Ceará e foi reprimida por Lima e Silva (UEMA, 2019). Foi uma revolta do período regencial, e não colonial."
+ },
+ {
+  "id": "GH4-19",
+  "enun": "O Museu Memorial da Balaiada, inaugurado em 2004, localiza-se em",
+  "alts": [
+   "São Luís, no Centro Histórico, na Praia Grande.",
+   "Alcântara, junto ao Centro de Lançamento.",
+   "Imperatriz, às margens do rio Tocantins.",
+   "Codó, onde chegou a ferrovia em 1920.",
+   "Caxias, cidade ocupada pelos balaios durante a revolta."
+  ],
+  "gab": "E",
+  "com": "O Museu Memorial da Balaiada fica em Caxias (2004), com estátuas de Raimundo Gomes, Balaio e Negro Cosme (UEMA, 2019)."
+ },
+ {
+  "id": "GH4-20",
+  "enun": "Na Primeira República, Caxias recebeu o epíteto de “Princesa do Sertão”. Nesse período, a cidade",
+  "alts": [
+   "viveu um processo de modernização, com códigos de posturas que interferiram nos comportamentos da população.",
+   "foi capital do estado, após a transferência do governo para o interior.",
+   "foi palco da Setembrada, contra os portugueses, após a abdicação.",
+   "sediou a fundação da Academia Brasileira de Letras, por iniciativa de Coelho Neto.",
+   "foi ocupada por tropas holandesas, que ali instalaram engenhos de açúcar."
+  ],
+  "gab": "A",
+  "com": "Fontes da UEMA (2019) registram a modernização de Caxias na Primeira República, com códigos de posturas que buscavam disciplinar os comportamentos. A cidade teve fábrica têxtil e foi a segunda da província na Balaiada."
+ },
+ {
+  "id": "GH4-21",
+  "enun": "O MST, o MOQUIBOM e as quebradeiras de coco participaram de lutas sociais no Maranhão contemporâneo. Essas lutas",
+  "alts": [
+   "defendem a privatização das terras públicas e a expulsão de comunidades tradicionais do litoral, em favor da pecuária extensiva.",
+   "limitam-se ao meio urbano e à greve da meia passagem, sem relação com a questão da terra ou com os povos tradicionais.",
+   "reivindicam acesso à terra e reconhecimento territorial, acionando por vezes o paradigma do Bem-Viver das Constituições andinas.",
+   "são lideradas por grandes proprietários, que pedem a ampliação da fronteira agrícola e a regularização de suas posses no Cerrado.",
+   "dispensam o apoio do Estado, pois as terras tradicionais já foram titularizadas em sua totalidade, segundo o Censo agropecuário."
+  ],
+  "gab": "C",
+  "com": "Bernat, Ferreira e Sousa (2019): o MOQUIBOM liderou ocupações do INCRA-MA, depois somadas a sem-terra, indígenas, ribeirinhos e quebradeiras de coco, acionando o paradigma do Bem-Viver."
+ },
+ {
+  "id": "GH4-22",
+  "enun": "A greve da meia passagem de 1979, em São Luís, ocorreu num contexto nacional marcado",
+  "alts": [
+   "pela abertura política, com a Lei de Anistia e a reorganização da UNE.",
+   "pela proclamação da República e a separação entre Igreja e Estado.",
+   "pelo fim do Estado Novo e a convocação da Assembleia Constituinte de 1946.",
+   "pelo auge da ditadura militar, com a instalação do AI-5 e a censura prévia.",
+   "pela redemocratização completa, com eleições diretas para presidente em 1989."
+  ],
+  "gab": "A",
+  "com": "Abrantes e Santos (2021): em 1979, a Lei de Anistia e a reorganização da UNE (31º Congresso, em Salvador) marcaram a abertura; em São Luís, os protestos ocorreram de 14 a 24 de setembro."
+ },
+ {
+  "id": "GH4-23",
+  "enun": "As duas atividades econômicas mais importantes que impulsionaram a ocupação do território maranhense nos séculos XVIII e XIX foram",
+  "alts": [
+   "a produção do açúcar e a cultura do algodão.",
+   "a extração da borracha e a pecuária.",
+   "a mineração e a coleta das “drogas do sertão”.",
+   "a pecuária e a cultura do algodão.",
+   "a produção do açúcar e a coleta das “drogas do sertão”."
+  ],
+  "gab": "D",
+  "com": "Questão adaptada da SEAPS-MA 2009 (FCC). A pecuária entrou pelo médio Parnaíba no século XVIII e o algodão dinamizou a economia da Companhia Geral; o arroz acompanhou o ciclo exportador. Açúcar e borracha tiveram papel menor na ocupação."
+ },
+ {
+  "id": "GH4-26",
+  "enun": "O reggae foi adotado pelos maranhenses a partir da década de 1970. Entre as marcas do reggae maranhense, estão",
+  "alts": [
+   "a roda de mulheres com tambores e a punga, em devoção a São Benedito.",
+   "o auto de Pai Francisco e Catirina, com sotaques de matraca e zabumba.",
+   "o culto aos voduns da Casa das Minas, de tradição jeje.",
+   "o ciclo junino de Santo Antônio, São João, São Pedro e São Marçal.",
+   "a dança em pares, “agarradinha”, as radiolas e bandas como a Tribo de Jah."
+  ],
+  "gab": "E",
+  "com": "Marcas do reggae maranhense (UEMA, 2019; Parecer do Senado nº 105/2023): dança “agarradinha”, radiolas e a banda Tribo de Jah (desde 1986). As demais alternativas descrevem o Tambor de Crioula, o Bumba meu boi, o Tambor de Mina e o ciclo junino."
+ }
+]

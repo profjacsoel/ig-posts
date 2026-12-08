@@ -1,0 +1,613 @@
+[
+ {
+  "id": "CGLP1-17",
+  "enun": "As normas de concordância verbal estão plenamente observadas na frase:",
+  "alts": [
+   "A maior parte das propostas de leitura apresentadas pelo autor exigem pouco investimento, mas depende de planejamento.",
+   "Faltam às escolas do interior bibliotecas abertas e acervos atualizados.",
+   "Deve existir, segundo o autor, motivos suficientes para mudar a escola.",
+   "Discute-se, nas reuniões pedagógicas, as práticas de leitura mais eficazes.",
+   "Haviam muitas crianças sem acesso a livros em casa."
+  ],
+  "gab": "B",
+  "com": "Em (B), o sujeito posposto \"bibliotecas abertas e acervos atualizados\" está no plural e o verbo \"faltam\" concorda com ele. (E): \"haver\" = existir é impessoal → \"Havia\". (D): passiva sintética com sujeito plural → \"Discutem-se as práticas\". (A): com expressão partitiva, o verbo pode ir ao singular ou ao plural, mas os dois verbos do mesmo sujeito têm de concordar entre si (\"exigem… dependem\" ou \"exige… depende\"). (C): \"motivos\" é sujeito → \"Devem existir\"."
+ },
+ {
+  "id": "CGLP1-18",
+  "enun": "Transpondo-se para a voz passiva a frase A escola desperdiça a chance de formar leitores, a forma verbal resultante será:",
+  "alts": [
+   "tinha sido desperdiçada",
+   "é desperdiçada",
+   "foi desperdiçada",
+   "desperdiça-se",
+   "era desperdiçada"
+  ],
+  "gab": "B",
+  "com": "O verbo \"desperdiça\" está no presente do indicativo. Na passiva analítica: SER no presente + particípio: \"A chance de formar leitores é desperdiçada pela escola\". \"Desperdiça-se\" é passiva sintética e não seria a forma \"resultante\" com agente expresso."
+ },
+ {
+  "id": "CGLP2-04",
+  "enun": "— Agora você vai jantar, tomar banho e dormir cedo. Transpondo-se a fala da mãe para o discurso indireto, obtém-se, de acordo com a norma-padrão:",
+  "alts": [
+   "A mãe disse que naquele momento ela iria jantar, tomar banho e dormir cedo.",
+   "A mãe disse que agora você ia jantar, tomar banho e dormir cedo.",
+   "A mãe disse que naquele momento ela vá jantar, tomar banho e dormir bem cedo.",
+   "A mãe disse que agora ela vai jantar, tomar banho e dormir cedo.",
+   "A mãe disse: naquele momento ela iria jantar, tomar banho e dormir cedo."
+  ],
+  "gab": "A",
+  "com": "No indireto: \"agora\" → \"naquele momento\"; \"você\" → \"ela\"; \"vai\" (presente com valor de futuro) → \"iria\" (futuro do pretérito). (D) e (B) mantêm marcas do discurso direto; (C) usa o subjuntivo sem motivo; (E) mantém os dois-pontos, típicos do direto."
+ },
+ {
+  "id": "CGLP2-17",
+  "enun": "As normas de concordância verbal estão plenamente observadas na frase:",
+  "alts": [
+   "Precisam-se de recursos para restaurar os casarões abandonados.",
+   "Fazem muitos anos que os moradores deixam o Centro Histórico.",
+   "Os custos do restauro, que se elevam a cada ano, afastam os proprietários.",
+   "Existe, no Centro Histórico de São Luís, centenas de imóveis à espera de restauro.",
+   "O conjunto de sobrados e mirantes atraem visitantes do mundo inteiro."
+  ],
+  "gab": "C",
+  "com": "Em (C), \"afastam\" concorda com \"Os custos\", e \"se elevam\" concorda com o antecedente do \"que\" (\"custos\"). (D): \"Existem centenas\". (E): o núcleo é \"conjunto\" → \"atrai\". (A): com verbo transitivo indireto, o \"se\" indetermina o sujeito → \"Precisa-se de recursos\". (B): \"fazer\" indicando tempo é impessoal → \"Faz muitos anos\"."
+ },
+ {
+  "id": "CGLP2-27",
+  "enun": "De acordo com o Manual de Redação da Presidência da República, constituem atributos da redação oficial:",
+  "alts": [
+   "clareza, concisão, impessoalidade e formalidade.",
+   "uso de vocabulário técnico obrigatório em todas as comunicações.",
+   "liberdade de forma, dispensada a padronização.",
+   "originalidade, subjetividade e uso de gírias para aproximar o leitor.",
+   "prolixidade, para garantir que nenhuma informação se perca."
+  ],
+  "gab": "A",
+  "com": "O Manual lista como atributos: clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, e uso da norma-padrão. Subjetividade, prolixidade e liberdade de forma são o oposto."
+ },
+ {
+  "id": "CGLP3-08",
+  "enun": "Verifica-se o emprego de vírgula para assinalar a elipse (supressão) de um verbo em:",
+  "alts": [
+   "As estudantes, de farda azul, ocupam o fundo",
+   "Você, leitor, talvez nunca tenha pegado o ônibus das seis",
+   "a senhora ia sentada, a bacia no colo",
+   "O cobrador conhece todo mundo pelo nome e, quando falta troco, anota a dívida",
+   "um rapaz levantou-se, outro segurou a bacia"
+  ],
+  "gab": "C",
+  "com": "Em \"a bacia no colo\", está subentendido o verbo (\"a bacia [ia] no colo\"); a vírgula marca essa elipse. Em (A), as vírgulas isolam a expressão \"de farda azul\", intercalada. Em (B), a vírgula isola o vocativo; em (E), separa orações coordenadas; em (D), isola oração adverbial intercalada."
+ },
+ {
+  "id": "CGLP3-25",
+  "enun": "a revolta não surgiu do nada, mas de tensões acumuladas durante décadas. No contexto, a expressão \"não… mas\" estabelece relação de",
+  "alts": [
+   "adição, somando duas causas igualmente importantes.",
+   "conformidade, indicando que a revolta seguiu exatamente o rumo das tensões.",
+   "retificação, negando uma ideia e afirmando outra em seu lugar.",
+   "tempo, indicando a sequência entre o nada e as tensões.",
+   "condição, indicando que a revolta dependia das tensões."
+  ],
+  "gab": "C",
+  "com": "A construção \"não X, mas Y\" nega uma ideia (surgiu do nada) e a substitui por outra (surgiu de tensões acumuladas): é uma relação de retificação, com valor adversativo."
+ },
+ {
+  "id": "CGLP4-08",
+  "enun": "Ela respondeu que era de São Luís, e a sala inteira fez \"ah\", como se aquilo explicasse muita coisa. As aspas foram empregadas para",
+  "alts": [
+   "indicar ironia do narrador.",
+   "marcar um título de obra.",
+   "indicar uma citação da LDB.",
+   "assinalar um estrangeirismo.",
+   "destacar a reprodução de uma expressão oral da turma."
+  ],
+  "gab": "E",
+  "com": "As aspas destacam a interjeição \"ah\", reprodução da reação oral da turma."
+ },
+ {
+  "id": "CGLP4-09",
+  "enun": "As normas de concordância estão plenamente observadas na frase:",
+  "alts": [
+   "Faltava, naquela tarde, três alunos da turma.",
+   "Os próprios alunos explicaram a ausência dos colegas.",
+   "Seguia anexo ao plano de aula as listas de chamada.",
+   "A professora ficou meia confusa com o riso inesperado da turma.",
+   "Estavam incluso no plano o tempo e as perguntas."
+  ],
+  "gab": "B",
+  "com": "\"Próprios\" concorda em gênero e número com \"alunos\". (C): \"Seguiam anexas… as listas\". (A): \"Faltavam… três alunos\". (D): \"meio\" é advérbio e não varia: \"meio confusa\". (E): \"Estavam inclusos… o tempo e as perguntas\"."
+ },
+ {
+  "id": "CGLP4-17",
+  "enun": "Transpondo-se para a voz passiva a frase Os turistas deixam lixo nas lagoas, a forma verbal resultante será:",
+  "alts": [
+   "são deixados",
+   "era deixado",
+   "deixa-se",
+   "é deixado",
+   "foi deixado"
+  ],
+  "gab": "D",
+  "com": "\"Deixam\" está no presente; o novo sujeito (\"lixo\") está no singular: \"Lixo é deixado nas lagoas pelos turistas\"."
+ },
+ {
+  "id": "CGLP4-19",
+  "enun": "Se o título internacional servir apenas para atrair mais visitantes, terá sido uma oportunidade perdida. Mantém-se a correta correlação entre os tempos verbais caso se substitua \"servir\" por \"servisse\" e \"terá sido\" por:",
+  "alts": [
+   "será",
+   "tenha sido",
+   "foi",
+   "teria sido",
+   "tinha sido"
+  ],
+  "gab": "D",
+  "com": "Com o pretérito imperfeito do subjuntivo (\"servisse\") na oração condicional, a principal vai para o futuro do pretérito: \"teria sido\". Com o futuro do subjuntivo (\"servir\"), o texto usa o futuro do presente composto (\"terá sido\")."
+ },
+ {
+  "id": "CGLP4-29",
+  "enun": "As normas de concordância verbal estão plenamente observadas na frase:",
+  "alts": [
+   "Foi Maria Firmina uma das autoras que mais sofreram com o esquecimento.",
+   "Recuperou-se, no final do século XX, as obras da autora.",
+   "Os críticos que ignorou a obra hoje a estudam com atenção.",
+   "Ainda existe, nas bibliotecas, poucos exemplares de Úrsula.",
+   "Faz mais de cento e cinquenta anos que publicaram-se as páginas de Úrsula."
+  ],
+  "gab": "A",
+  "com": "Com \"uma das… que\", o verbo vai preferencialmente para o plural: \"uma das autoras que mais sofreram\". (D): \"existem… poucos exemplares\". (B): \"Recuperaram-se… as obras\". (C): o \"que\" retoma \"Os críticos\", e o verbo concorda com esse antecedente: \"que ignoraram\". (E): \"Úrsula\" é singular, e há próclise obrigatória depois de \"que\": \"que se publicou Úrsula\"."
+ },
+ {
+  "id": "CGLP5-21",
+  "enun": "Transpondo-se para o discurso indireto a fala \"Vou falar da cooperativa amanhã\", dita por Dona Celeste ao neto, obtém-se:",
+  "alts": [
+   "Dona Celeste disse ao neto: falaria da cooperativa no dia seguinte.",
+   "Dona Celeste disse ao neto que vai falar da cooperativa amanhã.",
+   "Dona Celeste disse ao neto que fosse falar da cooperativa no dia seguinte.",
+   "Dona Celeste disse ao neto que vá falar da cooperativa no dia seguinte.",
+   "Dona Celeste disse ao neto que ia falar da cooperativa no dia seguinte."
+  ],
+  "gab": "E",
+  "com": "No discurso indireto, o presente \"vou\" passa ao pretérito imperfeito \"ia\" (ou ao futuro do pretérito) e \"amanhã\" passa a \"no dia seguinte\". Manter \"vai\" e \"amanhã\" é conservar as marcas do momento da fala. O subjuntivo (fosse, vá) transforma a declaração em ordem dada ao neto. Os dois-pontos sem conjunção \"que\" misturam os discursos."
+ },
+ {
+  "id": "CGLP5-23",
+  "enun": "Considerando a norma-padrão, o verbo está corretamente flexionado em:",
+  "alts": [
+   "Cabe aos professores, mais do que denunciar as telas, oferecer experiências de leitura demorada.",
+   "Já no século XIX havia quem lamentassem a influência dos jornais.",
+   "Existe, segundo o autor, condições materiais que favorecem a atenção dos leitores.",
+   "Haviam, no século XIX, críticos que culpavam os jornais pela dispersão do público.",
+   "Fazem séculos que se lamenta a suposta decadência da leitura."
+  ],
+  "gab": "A",
+  "com": "O sujeito de \"cabe\" é a oração \"oferecer experiências...\"; com sujeito oracional, o verbo fica no singular. \"Quem\" como sujeito leva o verbo para a 3ª pessoa do singular (lamentasse). \"Existir\" concorda com o sujeito \"condições\" (existem). \"Fazer\", indicando tempo decorrido, e \"haver\", no sentido de existir, são impessoais: faz séculos, havia críticos."
+ },
+ {
+  "id": "CGLP5-24",
+  "enun": "O verbo indicado entre parênteses deverá flexionar-se no PLURAL para preencher corretamente a lacuna da frase:",
+  "alts": [
+   "Não ...... (bastar) às escolas denunciar as telas e os aparelhos.",
+   "...... (caber) aos professores e à família oferecer experiências de leitura.",
+   "Já ...... (haver) críticos dos jornais no século XIX.",
+   "...... (faltar) aos leitores de hoje condições que os de ontem tinham.",
+   "...... (fazer) dois séculos que se lamenta a dispersão dos leitores."
+  ],
+  "gab": "D",
+  "com": "O sujeito de \"faltar\" é \"condições\": faltam aos leitores condições. Com \"bastar\" e \"caber\", o sujeito é oracional (denunciar..., oferecer...), e o verbo fica no singular, mesmo com complementos no plural. \"Haver\" (existir) e \"fazer\" (tempo decorrido) são impessoais."
+ },
+ {
+  "id": "CGLP5-25",
+  "enun": "Está correto o emprego do verbo, quanto à concordância, em:",
+  "alts": [
+   "Vendem-se, na papelaria do bairro, apostilas e cadernos de questões.",
+   "Tratam-se de questões antigas, já debatidas no século XIX.",
+   "Discutiu-se, na reunião pedagógica, as condições materiais da leitura.",
+   "Observou-se, nas últimas décadas, mudanças no comportamento dos leitores.",
+   "Precisam-se de leitores atentos nas escolas públicas do estado."
+  ],
+  "gab": "A",
+  "com": "Voz passiva sintética: \"apostilas e cadernos são vendidos\", logo \"vendem-se\". Com verbo que pede preposição (precisar de, tratar de), o \"se\" é índice de indeterminação do sujeito e o verbo fica no singular (precisa-se, trata-se). \"Discutir\" e \"observar\" são transitivos diretos: as condições foram discutidas, mudanças foram observadas, logo \"discutiram-se\" e \"observaram-se\"."
+ },
+ {
+  "id": "CGLP5-26",
+  "enun": "Está correta a concordância nominal em:",
+  "alts": [
+   "Era necessário paciência para abrir aquele envelope.",
+   "Dona Celeste ficou meia apreensiva durante três dias.",
+   "Seguem anexo à carta o certificado e o convite.",
+   "Ela mesmo dobrou a carta e a guardou na gaveta.",
+   "O sócio mais antigo e a viúva foram homenageadas pelo banco."
+  ],
+  "gab": "A",
+  "com": "Com substantivo sem determinante, \"é necessário\" fica invariável (é necessário paciência; mas \"é necessária a paciência\"). \"Anexo\" é adjetivo e concorda com o que se anexa (anexos). \"Meio\", advérbio (um pouco), é invariável. \"Mesmo\", reforçando \"ela\", concorda: ela mesma. Com sujeito de gêneros diferentes, o adjetivo vai para o masculino plural: homenageados."
+ },
+ {
+  "id": "CGLP5-27",
+  "enun": "Está correto o emprego do pronome relativo em:",
+  "alts": [
+   "A homenagem que os sócios aspiravam aconteceria no banco.",
+   "Seu Antenor era o funcionário que todos confiavam.",
+   "Os pés de acerola, aos quais ela plantara, ficavam no quintal.",
+   "Era um convite com o qual Dona Celeste não contava.",
+   "A cooperativa, cuja os sócios eram antigos, foi absorvida pelo banco."
+  ],
+  "gab": "D",
+  "com": "\"Contar com algo\": a preposição exigida pelo verbo vem antes do relativo (com o qual). \"Cujo\" não admite artigo depois de si (cujos sócios). \"Confiar em alguém\": em quem todos confiavam. \"Plantar\" é transitivo direto: os quais ela plantara. \"Aspirar\", no sentido de desejar, pede \"a\": a que os sócios aspiravam."
+ },
+ {
+  "id": "CGLP5-28",
+  "enun": "Preenchem corretamente as lacunas da frase \"Ela se referia ...... cooperativa, ...... qual dedicara muitos anos, e não ...... instituição que ...... absorvera\" os elementos da alternativa:",
+  "alts": [
+   "a – à – a – à",
+   "à – à – a – a",
+   "à – à – à – a",
+   "à – a – à – a",
+   "a – a – à – à"
+  ],
+  "gab": "C",
+  "com": "\"Referir-se a + a cooperativa\" = à. \"Dedicar anos a + a qual\" = à qual. Na terceira lacuna, subentende-se \"(se referia) à instituição\": há crase. Na última, \"a\" é pronome oblíquo, objeto direto de \"absorvera\" (que a absorvera), e pronome não recebe acento grave."
+ },
+ {
+  "id": "CGLP5-29",
+  "enun": "Está correta a flexão do verbo destacado em:",
+  "alts": [
+   "Quando o neto vir a carta, entenderá o medo da avó.",
+   "Ela interviu na conversa para recusar a ajuda do neto.",
+   "Os sócios que se absteram de falar receberam o certificado.",
+   "Se o banco requisesse os documentos, ela os entregaria no mesmo dia.",
+   "Se a avó manter a calma, a homenagem será tranquila."
+  ],
+  "gab": "A",
+  "com": "\"Vir\" é o futuro do subjuntivo de \"ver\" (quando eu vir, quando ele vir). \"Requerer\" é regular nesse tempo: requeresse. \"Abster-se\" segue \"ter\": abstiveram. \"Manter\" também: se mantiver. \"Intervir\" segue \"vir\": interveio."
+ },
+ {
+  "id": "LP2-05",
+  "enun": "O mulato (1881), de Aluísio Azevedo, ambientado em São Luís do Maranhão, é considerado o marco inicial do Naturalismo no Brasil. O romance trata, principalmente,",
+  "alts": [
+   "do preconceito racial que impede o protagonista, Raimundo, de ser aceito, apesar da formação e da riqueza.",
+   "da vida de um cortiço no Rio de Janeiro, no qual o meio determina o comportamento coletivo dos moradores.",
+   "da saga de um bandeirante paulista que desbrava o interior e enfrenta tribos indígenas hostis.",
+   "da trajetória de um imigrante alemão que se estabelece no Espírito Santo em busca de terras.",
+   "do cotidiano de um funcionário público do Segundo Reinado e de seus amores burgueses."
+  ],
+  "gab": "A",
+  "com": "Em O mulato, Raimundo, filho de uma escrava e de um comerciante português, retorna a São Luís formado em Direito e é rejeitado pelo preconceito racial. A vida de um cortiço é tema de O cortiço (Rio de Janeiro); o imigrante alemão no Espírito Santo é de Canaã, de Graça Aranha; as demais alternativas não correspondem à obra."
+ },
+ {
+  "id": "LP2-12",
+  "enun": "Desde o século XIX, São Luís é chamada de “Atenas Brasileira”. Esse epíteto se explica",
+  "alts": [
+   "pela semelhança arquitetônica entre o centro histórico da cidade e os templos gregos.",
+   "pela colonização grega do litoral maranhense, que deixou herança linguística e religiosa.",
+   "pela adoção do idioma grego como língua oficial das escolas maranhenses no Império.",
+   "pela concentração de escritores e intelectuais que o Maranhão produziu no século XIX.",
+   "pela vitória do Maranhão em competições esportivas, que lembravam os jogos da Antiguidade."
+  ],
+  "gab": "D",
+  "com": "A expressão destaca a vida intelectual maranhense do século XIX, com autores como Gonçalves Dias, Odorico Mendes (tradutor de Virgílio e Homero), Sotero dos Reis e João Lisboa. Não se relaciona à arquitetura, à colonização grega, ao idioma ou ao esporte."
+ },
+ {
+  "id": "LP2-22",
+  "enun": "Leia o período: “A tarde cansada sentou-se na varanda e ouviu o ruído azul do mar.” Nele aparecem, respectivamente,",
+  "alts": [
+   "metonímia e antítese, pela troca do todo pela parte e pelo contraste de ideias.",
+   "catacrese e pleonasmo, pelo uso de termos de sentido necessário e pela repetição de ideia.",
+   "prosopopeia (“a tarde cansada sentou-se”) e sinestesia (“ruído azul”, associação do som à cor).",
+   "hipérbole e eufemismo, pelo exagero da emoção e pela atenuação de uma ideia desagradável.",
+   "comparação e ironia, pela aproximação explícita de elementos e pelo sentido oposto ao literal."
+  ],
+  "gab": "C",
+  "com": "“A tarde sentou-se” atribui ação humana a elemento não humano: prosopopeia (personificação). “Ruído azul” mistura audição e visão: sinestesia. Não há metonímia, catacrese, hipérbole nem comparação com conectivo."
+ },
+ {
+  "id": "LP2-23",
+  "enun": "Em “Os alunos estavam felizes e tristes ao mesmo tempo: era a alegria amarga da despedida”, as figuras de linguagem que aparecem são",
+  "alts": [
+   "a metonímia (alunos) e a elipse (despedida), que substituem termos e omitem palavras da frase.",
+   "a prosopopeia (despedida) e a catacrese (amarga), que humanizam o sentimento e criam nomes novos.",
+   "a hipérbole (felizes e tristes) e o eufemismo (alegria), que exageram e atenuam as ideias.",
+   "o pleonasmo (ao mesmo tempo) e o polissíndeto (e), que repetem ideias e conjunções.",
+   "a antítese (felizes e tristes) e o oxímoro ou paradoxo (“alegria amarga”), que aproximam sentidos contrários."
+  ],
+  "gab": "E",
+  "com": "“Felizes e tristes” opõe duas ideias (antítese); “alegria amarga” une, em uma só expressão, termos contraditórios (oxímoro, um tipo de paradoxo). As demais figuras não aparecem ou não estão corretamente identificadas."
+ },
+ {
+  "id": "LP2-24",
+  "enun": "Das frases a seguir, a única que apresenta uma catacrese, isto é, o emprego de termo figurado por falta de nome específico na língua, é:",
+  "alts": [
+   "“O sol, hoje, está a chorar sobre a cidade.”",
+   "“Li todo o Machado de Assis nas férias.”",
+   "“Ele é uma verdadeira raposa nos negócios.”",
+   "“O pé da mesa estava quebrado.”",
+   "“Choveram críticas à nova lei.”"
+  ],
+  "gab": "D",
+  "com": "“Pé da mesa” usa o termo “pé” figuradamente porque a língua não tem outro nome específico: catacrese. A segunda é prosopopeia; a terceira, metonímia (autor pela obra); a quarta, metáfora; a última, hipérbole/metáfora."
+ },
+ {
+  "id": "LP2-27",
+  "enun": "Observe as frases e assinale aquela em que há a figura de linguagem chamada metonímia.",
+  "alts": [
+   "“O vento sussurrava segredos pela janela.”",
+   "“Seus olhos são duas estrelas no meio da noite.”",
+   "“Li Gonçalves Dias nas férias e gostei muito.”",
+   "“Ficou tão feliz que subiu ao céu de alegria.”",
+   "“Silêncio, silêncio ensurdecedor da sala.”"
+  ],
+  "gab": "C",
+  "com": "Em “Li Gonçalves Dias”, o nome do autor substitui sua obra: metonímia. O vento que sussurra é prosopopeia; os olhos como estrelas, metáfora; subir ao céu de alegria, hipérbole; “silêncio ensurdecedor”, paradoxo."
+ },
+ {
+  "id": "LP2-29",
+  "enun": "Leia o período: “Pedro comprou livros; Ana, revistas.” A omissão do verbo “comprou” na segunda oração, por já ter aparecido na primeira, constitui",
+  "alts": [
+   "pleonasmo, pois a ideia expressa pelo verbo é repetida de modo desnecessário na mesma oração.",
+   "polissíndeto, pois as orações são ligadas por conjunções repetidas, a fim de dar ritmo à frase.",
+   "silepse, pois a concordância se faz com a ideia e não com a forma gramatical das palavras.",
+   "anacoluto, pois a construção da frase é interrompida e retomada por outra estrutura sintática.",
+   "zeugma, tipo de elipse em que o termo omitido já foi mencionado e é facilmente recuperado pelo contexto."
+  ],
+  "gab": "E",
+  "com": "A omissão de termo já expresso (aqui, o verbo “comprou”) é zeugma. Pleonasmo seria repetição; polissíndeto, repetição de conjunções; silepse,"
+ },
+ {
+  "id": "LP3-14",
+  "enun": "Leia a frase. “O diretor disse ao professor que ele seria promovido no próximo ano.” Do ponto de vista da coesão referencial, o problema do período é",
+  "alts": [
+   "a ausência de conectivo entre as orações, que impede a compreensão da relação lógica entre elas.",
+   "o uso da voz passiva, que torna impossível identificar o agente da promoção.",
+   "a repetição desnecessária do substantivo “professor”, que torna o período redundante.",
+   "a falta de concordância entre o verbo “seria” e o sujeito “diretor”, que está no singular.",
+   "a ambiguidade do pronome “ele”, que pode se referir ao diretor ou ao professor."
+  ],
+  "gab": "E",
+  "com": "O pronome “ele” admite duas referências (o diretor ou o professor). Pode-se desfazer a ambiguidade assim: “O diretor disse ao professor: ‘Você será promovido’” ou “O diretor disse ao professor que o próprio diretor seria promovido”. Os demais problemas apontados não existem."
+ },
+ {
+  "id": "LP3-27",
+  "enun": "Leia a manchete: “Polícia prende suspeito de roubo de carro armado.” A ambiguidade da manchete decorre",
+  "alts": [
+   "de “armado” poder modificar “suspeito”, “roubo” ou “carro”, pela posição na frase.",
+   "do uso de uma palavra de sentido figurado, que impede a interpretação literal.",
+   "da ausência do sujeito, que não permite identificar quem realizou a prisão.",
+   "da repetição de preposições, que obscurece a relação entre os termos da frase.",
+   "do uso de gíria, que impede a compreensão da mensagem por qualquer leitor."
+  ],
+  "gab": "A",
+  "com": "O adjetivo “armado” pode se referir ao suspeito, ao roubo ou ao carro, por ocupar posição final: ambiguidade sintática. A manchete traz sujeito (“Polícia”) e não tem figuras de linguagem nem gíria."
+ },
+ {
+  "id": "LP3-28",
+  "enun": "A frase “Ele disse: ‘Amanhã não irei à escola’”, em discurso direto, deve ser transposta para o discurso indireto como:",
+  "alts": [
+   "Ele disse que amanhã não irei à escola.",
+   "Ele disse que, no dia seguinte, não iria à escola.",
+   "Ele disse que, amanhã, não irá à escola.",
+   "Ele disse que no dia anterior não foi à escola.",
+   "Ele disse que hoje não ia à escola."
+  ],
+  "gab": "B",
+  "com": "Na passagem do discurso direto ao indireto, mudam a pessoa verbal, o tempo e o advérbio: “amanhã” → “no dia seguinte”; “irei” (futuro do presente) → “iria” (futuro do pretérito), com verbo de elocução no passado."
+ },
+ {
+  "id": "LP4-04",
+  "enun": "Leia a frase: “Tem muitos alunos novos na escola este ano.” Na fala culta cotidiana, é comum o uso do verbo “ter” com o sentido de “existir”. De acordo com a norma-padrão, a frase seria escrita assim:",
+  "alts": [
+   "“Há muitos alunos novos na escola este ano.”",
+   "“Haverá muitos alunos novos na escola este ano.”",
+   "“Têm muitos alunos novos na escola este ano.”",
+   "“Existe muitos alunos novos na escola este ano.”",
+   "“Houveram muitos alunos novos na escola este ano.”"
+  ],
+  "gab": "A",
+  "com": "Com sentido de existir, o verbo “haver” é impessoal e fica na 3ª pessoa do singular: “Há muitos alunos”. Mudar o tempo (“haverá”) altera o sentido; “têm” e “existe” estão em desacordo com a norma-padrão ou com a concordância (“existem”); “houveram” viola a impessoalidade."
+ },
+ {
+  "id": "LP4-07",
+  "enun": "Dentre as palavras a seguir, a única formada por parassíntese, isto é, pelo acréscimo simultâneo de prefixo e de sufixo ao radical, é",
+  "alts": [
+   "reaprender.",
+   "infelizmente.",
+   "enriquecer.",
+   "guarda-chuva.",
+   "felizmente."
+  ],
+  "gab": "C",
+  "com": "“Enriquecer” = en- + rico + -ecer: nenhum dos dois acréscimos existe isoladamente (não há “enrico” nem “riquecer”). “Reaprender” é prefixação; “infelizmente” e “felizmente” são sufixação (e prefixação em in-feliz); “guarda-chuva” é composição."
+ },
+ {
+  "id": "LP4-08",
+  "enun": "Em português, as palavras podem ser formadas por derivação (prefixos e sufixos) ou composição (união de radicais). Os compostos por aglutinação, em que se perde parte dos elementos, são:",
+  "alts": [
+   "guarda-roupa, beija-flor e couve-flor.",
+   "planalto, fidalgo e vinagre.",
+   "pontapé, passatempo e girassol-do-campo.",
+   "infeliz, desleal e reaprender.",
+   "felizmente, tristeza e amizade."
+  ],
+  "gab": "B",
+  "com": "Em “planalto” (plano + alto), “fidalgo” (filho + de + algo) e “vinagre” (vinho + acre) há fusão e alteração fonética dos elementos (aglutinação). “Guarda- roupa”, “beija-flor” e “couve-flor” são justaposição; “infeliz”, “desleal” e “reaprender” são derivados por prefixação; “felizmente”, “tristeza” e “amizade”, por sufixação."
+ },
+ {
+  "id": "LP4-10",
+  "enun": "Assinale a frase que está de acordo com a norma-padrão quanto à concordância verbal.",
+  "alts": [
+   "Houveram muitos problemas na aplicação da prova.",
+   "Fazem dois anos que a escola foi reformada.",
+   "Devem haver soluções para o impasse.",
+   "Existem muitos desafios a serem vencidos pelos professores da rede estadual.",
+   "Haviam dúvidas sobre o edital do concurso."
+  ],
+  "gab": "D",
+  "com": "“Existir” é pessoal e concorda com o sujeito (“desafios”). “Haver” com sentido de existir ou ocorrer é impessoal (“houve”, “havia”, “deve haver”); “fazer” indicando tempo decorrido também é impessoal (“faz dois anos”)."
+ },
+ {
+  "id": "LP4-12",
+  "enun": "Assinale a frase em que a regência verbal está de acordo com a norma-padrão.",
+  "alts": [
+   "O candidato aspira o cargo de professor na rede estadual.",
+   "Os alunos obedecem as regras de conduta da escola.",
+   "Informei os alunos de que a data da prova foi alterada.",
+   "Prefiro estudar de manhã do que estudar à noite.",
+   "O filme que assisti ontem foi premiado em Cannes."
+  ],
+  "gab": "C",
+  "com": "“Informar alguém de/sobre algo” é regência correta. As demais frases correspondem a: “aspirar ao cargo”; “obedecer às regras”; “preferir estudar de manhã a estudar à noite”; “o filme a que assisti”."
+ },
+ {
+  "id": "LP4-13",
+  "enun": "Assinale a frase em que o sinal indicativo de crase está empregado de acordo com a norma-padrão.",
+  "alts": [
+   "Chegamos à tempo de ver o início do jogo.",
+   "Entreguei o convite à todos os colegas da turma.",
+   "Estamos dispostos à ajudar a comunidade escolar.",
+   "Viajei à Brasília para participar do congresso.",
+   "Referi-me à diretora ontem, durante a reunião de pais."
+  ],
+  "gab": "E",
+  "com": "Há crase em “referi-me à diretora” (a preposição + artigo). Nas demais: “a tempo” (locução sem artigo); “a todos” (pronome indefinido); “a ajudar” (verbo); “a Brasília” (nome de cidade sem artigo)."
+ },
+ {
+  "id": "LP4-14",
+  "enun": "Assinale a frase em que a colocação do pronome átono está de acordo com a norma-padrão.",
+  "alts": [
+   "Nunca me disseram a verdade sobre o caso.",
+   "Nunca disseram-me a verdade sobre o caso.",
+   "Quem disse-me que a prova foi adiada?",
+   "Me deram os documentos hoje de manhã.",
+   "Ela não deu-me o recado a tempo."
+  ],
+  "gab": "A",
+  "com": "Palavras de sentido negativo (“nunca”, “não”) e pronomes interrogativos (“quem”) atraem o pronome átono: próclise. Em início de frase, no registro formal, não se inicia com pronome oblíquo átono (“Deram-me os documentos”)."
+ },
+ {
+  "id": "LP4-15",
+  "enun": "Complete a frase com as formas verbais que respeitam a norma-padrão quanto a tempo e modo: “Se os candidatos ___ a prova com atenção, ___ aprovados.”",
+  "alts": [
+   "fariam – seriam",
+   "fizerem – seriam",
+   "fizessem – serão",
+   "fizessem – seriam",
+   "fazem – seriam"
+  ],
+  "gab": "D",
+  "com": "A estrutura de hipótese irreal pede pretérito imperfeito do subjuntivo na oração condicional (“fizessem”) e futuro do pretérito na principal (“seriam”). As outras combinações misturam tempos e modos de modo incompatível."
+ },
+ {
+  "id": "LP4-20",
+  "enun": "Assinale a frase em que o pronome relativo está empregado de acordo com a norma-padrão.",
+  "alts": [
+   "O prédio aonde trabalho fica distante do centro.",
+   "Esta é a aluna cujo a mãe é professora.",
+   "A cidade que moro é pequena e tranquila.",
+   "O filme que assisti ontem ganhou prêmios.",
+   "A professora com quem estudei é maranhense."
+  ],
+  "gab": "E",
+  "com": "“Com quem estudei” respeita a regência (“estudar com alguém”). Corrigindo as demais: “onde trabalho”; “cuja mãe”; “em que moro”; “a que"
+ },
+ {
+  "id": "LP4-21",
+  "enun": "A frase “Os alunos entregaram os trabalhos aos professores”, ao ser transposta para a voz passiva analítica, será escrita assim:",
+  "alts": [
+   "Os trabalhos foram entregues aos professores pelos alunos.",
+   "Os trabalhos foi entregue aos professores pelos alunos.",
+   "Os trabalhos entregaram-se aos professores pelos alunos.",
+   "Os trabalhos foram entregues pelos professores aos alunos.",
+   "Os alunos foram entregues aos professores como trabalhos."
+  ],
+  "gab": "A",
+  "com": "Na passiva analítica, o objeto direto vira sujeito (“os trabalhos”), o verbo assume a forma “ser” + particípio, concordando com o novo sujeito (“foram entregues”), e o antigo sujeito vira agente da passiva (“pelos alunos”)."
+ },
+ {
+  "id": "LP4-22",
+  "enun": "Assinale a frase em que há ERRO de concordância verbal com o pronome “se”.",
+  "alts": [
+   "Precisa-se de professores de Língua Portuguesa.",
+   "Vendem-se livros usados na biblioteca.",
+   "Aluga-se salas comerciais no centro da cidade.",
+   "Alugam-se casas para o período das férias.",
+   "Trata-se de um assunto muito importante."
+  ],
+  "gab": "C",
+  "com": "Com “se” apassivador, o verbo concorda com o sujeito paciente: “Alugam-se salas”. Com verbos que pedem preposição (precisar de, tratar de), o “se” indica indeterminação do sujeito e o verbo fica no singular. Logo, o erro está em “aluga- se salas”."
+ },
+ {
+  "id": "LP4-26",
+  "enun": "Assinale a frase grafada de acordo com o Acordo Ortográfico em vigor quanto à acentuação.",
+  "alts": [
+   "Eles crêem que a ideia é boa e veem vantagens no plano.",
+   "Eles creem que a idéia é boa e veem vantagens no plano.",
+   "Eles creem que a ideia é boa e veem vantagens no plano.",
+   "Eles creem que a ideia é boa e vêem vantagens no plano.",
+   "Eles creem que a ideia é boa e veêm vantagens no plano."
+  ],
+  "gab": "C",
+  "com": "Pelo Acordo de 1990, as formas “creem”, “veem” (e “leem”, “deem”) perderam o acento circunflexo, e “ideia” perdeu o acento agudo (paroxítona com ditongo aberto ei)."
+ },
+ {
+  "id": "LP4-27",
+  "enun": "Complete as lacunas: “___ você faltou à prova? Faltei ___ estava doente. Não sei o ___ de sua preocupação, nem ___ razão você se preocupa tanto.”",
+  "alts": [
+   "Porque – por que – porque – porquê",
+   "Por que – porque – porquê – por que",
+   "Por quê – porque – por que – porquê",
+   "Por que – por que – porquê – porque",
+   "Porque – porquê – por que – por que"
+  ],
+  "gab": "B",
+  "com": "Interrogação direta no início de frase: “por que”; resposta (explicação): “porque”; substantivo precedido de artigo (“o porquê”); “por que razão” (por que + substantivo)."
+ },
+ {
+  "id": "PLP6-27",
+  "enun": "Está correto o emprego do pronome relativo, de acordo com a norma-padrão, em:",
+  "alts": [
+   "O poeta de quem as obras li ontem era maranhense.",
+   "A escola na qual estudei nela foi reformada no ano passado.",
+   "O assunto que me referi na aula será cobrado na prova.",
+   "O aluno cujo o pai veio à reunião foi aprovado.",
+   "A pesquisa em cujos resultados o professor se baseou foi publicada."
+  ],
+  "gab": "E",
+  "com": "\"Basear-se em\": a preposição vem antes de \"cujos\", que concorda com \"resultados\" e não leva artigo depois de si. \"Cujo o pai\" tem artigo indevido. \"Referir-se a\" exige \"a que\" (ou \"ao qual\"). \"Na qual... nela\" repete o termo (pleonasmo vicioso). Para indicar posse, usa-se \"cujas obras li\", e não \"de quem as obras\"."
+ },
+ {
+  "id": "PLP6-28",
+  "enun": "Está de acordo com a norma-padrão a colocação do pronome oblíquo em:",
+  "alts": [
+   "Quando viu-me, o diretor sorriu.",
+   "Disse que far-se-ia a revisão na semana seguinte.",
+   "Me disseram que a prova será adiada.",
+   "Não diga-me que esqueceu o material.",
+   "Far-se-ão, no próximo semestre, novas avaliações."
+  ],
+  "gab": "E",
+  "com": "Com verbo no futuro do presente e sem palavra atrativa antes dele, a norma-padrão pede mesóclise: far-se-ão. Não se inicia frase com pronome oblíquo (\"Disseram-me\"). Palavras negativas (não), conjunções subordinativas (quando) e o \"que\" atraem o pronome para antes do verbo: \"não me diga\", \"quando me viu\", \"que se faria\"."
+ },
+ {
+  "id": "PLP6-29",
+  "enun": "Todas as palavras estão grafadas de acordo com o Acordo Ortográfico da Língua Portuguesa em vigor no Brasil em:",
+  "alts": [
+   "contrarregra – co-herdeiro – vôo – heróico",
+   "contra-regra – co-herdeiro – voo – heróico",
+   "contra-regra – coerdeiro – voo – heroico",
+   "contrarregra – coerdeiro – voo – heroico",
+   "contrarregra – coerdeiro – vôo – heroico"
+  ],
+  "gab": "D",
+  "com": "O prefixo terminado em vogal junta-se à palavra iniciada por r, dobrando a consoante (contrarregra). \"Co-\" aglutina-se e perde o h (coerdeiro). Caiu o acento do hiato -oo (voo) e do ditongo aberto oi em paroxítonas (heroico). Cada uma das outras alternativas tem ao menos uma forma anterior ao Acordo."
+ },
+ {
+  "id": "PLP6-30",
+  "enun": "Ocorre silepse de pessoa em:",
+  "alts": [
+   "Eu prefiro a poesia; ele, a prosa.",
+   "Vossa Excelência está cansado depois da longa sessão.",
+   "Os brasileiros adoramos uma boa conversa no fim da tarde.",
+   "O professor, ninguém sabia onde ele estava.",
+   "A multidão entrou no estádio e gritavam sem parar."
+  ],
+  "gab": "C",
+  "com": "O sujeito está na 3ª pessoa (\"os brasileiros\"), mas o verbo vai para a 1ª do plural (adoramos), porque quem fala se inclui no grupo: silepse de pessoa. \"Vossa Excelência está cansado\" é silepse de gênero. \"A multidão... gritavam\" é silepse de número. A omissão de \"prefere\" é zeugma. E \"O professor, ninguém sabia onde ele estava\" é anacoluto."
+ }
+]
