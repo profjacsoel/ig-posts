@@ -1,0 +1,13 @@
+{
+ "id": "LP2-22",
+ "enun": "Leia o período: “A tarde cansada sentou-se na varanda e ouviu o ruído azul do mar.” Nele aparecem, respectivamente,",
+ "alts": [
+  "metonímia e antítese, pela troca do todo pela parte e pelo contraste de ideias.",
+  "catacrese e pleonasmo, pelo uso de termos de sentido necessário e pela repetição de ideia.",
+  "prosopopeia (“a tarde cansada sentou-se”) e sinestesia (“ruído azul”, associação do som à cor).",
+  "hipérbole e eufemismo, pelo exagero da emoção e pela atenuação de uma ideia desagradável.",
+  "comparação e ironia, pela aproximação explícita de elementos e pelo sentido oposto ao literal."
+ ],
+ "gab": "C",
+ "com": "“A tarde sentou-se” atribui ação humana a elemento não humano: prosopopeia (personificação). “Ruído azul” mistura audição e visão: sinestesia. Não há metonímia, catacrese, hipérbole nem comparação com conectivo."
+}
