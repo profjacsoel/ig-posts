@@ -1,0 +1,13 @@
+{
+ "id": "CGLP5-24",
+ "enun": "O verbo indicado entre parênteses deverá flexionar-se no PLURAL para preencher corretamente a lacuna da frase:",
+ "alts": [
+  "Não ...... (bastar) às escolas denunciar as telas e os aparelhos.",
+  "...... (caber) aos professores e à família oferecer experiências de leitura.",
+  "Já ...... (haver) críticos dos jornais no século XIX.",
+  "...... (faltar) aos leitores de hoje condições que os de ontem tinham.",
+  "...... (fazer) dois séculos que se lamenta a dispersão dos leitores."
+ ],
+ "gab": "D",
+ "com": "O sujeito de \"faltar\" é \"condições\": faltam aos leitores condições. Com \"bastar\" e \"caber\", o sujeito é oracional (denunciar..., oferecer...), e o verbo fica no singular, mesmo com complementos no plural. \"Haver\" (existir) e \"fazer\" (tempo decorrido) são impessoais."
+}
