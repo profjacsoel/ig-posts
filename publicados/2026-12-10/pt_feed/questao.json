@@ -1,0 +1,13 @@
+{
+ "id": "LP4-13",
+ "enun": "Assinale a frase em que o sinal indicativo de crase está empregado de acordo com a norma-padrão.",
+ "alts": [
+  "Chegamos à tempo de ver o início do jogo.",
+  "Entreguei o convite à todos os colegas da turma.",
+  "Estamos dispostos à ajudar a comunidade escolar.",
+  "Viajei à Brasília para participar do congresso.",
+  "Referi-me à diretora ontem, durante a reunião de pais."
+ ],
+ "gab": "E",
+ "com": "Há crase em “referi-me à diretora” (a preposição + artigo). Nas demais: “a tempo” (locução sem artigo); “a todos” (pronome indefinido); “a ajudar” (verbo); “a Brasília” (nome de cidade sem artigo)."
+}
