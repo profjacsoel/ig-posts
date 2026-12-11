@@ -1,0 +1,13 @@
+{
+ "id": "CGLP5-25",
+ "enun": "Está correto o emprego do verbo, quanto à concordância, em:",
+ "alts": [
+  "Vendem-se, na papelaria do bairro, apostilas e cadernos de questões.",
+  "Tratam-se de questões antigas, já debatidas no século XIX.",
+  "Discutiu-se, na reunião pedagógica, as condições materiais da leitura.",
+  "Observou-se, nas últimas décadas, mudanças no comportamento dos leitores.",
+  "Precisam-se de leitores atentos nas escolas públicas do estado."
+ ],
+ "gab": "A",
+ "com": "Voz passiva sintética: \"apostilas e cadernos são vendidos\", logo \"vendem-se\". Com verbo que pede preposição (precisar de, tratar de), o \"se\" é índice de indeterminação do sujeito e o verbo fica no singular (precisa-se, trata-se). \"Discutir\" e \"observar\" são transitivos diretos: as condições foram discutidas, mudanças foram observadas, logo \"discutiram-se\" e \"observaram-se\"."
+}
