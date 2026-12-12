@@ -107,7 +107,7 @@
     "GH4-23",
     "GH4-18"
    ],
-   "pos": 3
+   "pos": 4
   }
  },
  "slots": {
@@ -132,10 +132,10 @@
   "geo_video": {
    "banco": "geografia",
    "inicio": "2026-12-09",
-   "gabarito_pendente": "publicados/2026-12-11/geo_video/gabarito.jpg",
-   "gabarito_ontem": "publicados/2026-12-10/geo_video/gabarito.jpg",
-   "ultima_data": "2026-12-11",
-   "ultima_id": "GH4-01",
+   "gabarito_pendente": "publicados/2026-12-12/geo_video/gabarito.jpg",
+   "gabarito_ontem": "publicados/2026-12-11/geo_video/gabarito.jpg",
+   "ultima_data": "2026-12-12",
+   "ultima_id": "GH1-25",
    "numero": 1
   }
  }
