@@ -1,0 +1,13 @@
+{
+ "id": "PLP6-29",
+ "enun": "Todas as palavras estão grafadas de acordo com o Acordo Ortográfico da Língua Portuguesa em vigor no Brasil em:",
+ "alts": [
+  "contrarregra – co-herdeiro – vôo – heróico",
+  "contra-regra – co-herdeiro – voo – heróico",
+  "contra-regra – coerdeiro – voo – heroico",
+  "contrarregra – coerdeiro – voo – heroico",
+  "contrarregra – coerdeiro – vôo – heroico"
+ ],
+ "gab": "D",
+ "com": "O prefixo terminado em vogal junta-se à palavra iniciada por r, dobrando a consoante (contrarregra). \"Co-\" aglutina-se e perde o h (coerdeiro). Caiu o acento do hiato -oo (voo) e do ditongo aberto oi em paroxítonas (heroico). Cada uma das outras alternativas tem ao menos uma forma anterior ao Acordo."
+}
