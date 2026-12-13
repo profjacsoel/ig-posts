@@ -1,0 +1,14 @@
+{
+ "id": "GH2-03",
+ "enun": "O clima maranhense é marcado por forte sazonalidade das chuvas, com período chuvoso concentrado de janeiro a abril. Entre os sistemas atmosféricos responsáveis por esse período, destaca-se",
+ "alts": [
+  "a Zona de Convergência Intertropical (ZCIT), cinturão de nuvens formado pelo encontro dos ventos alísios na faixa equatorial.",
+  "a Massa Tropical Continental, que provoca chuvas constantes durante todo o ano em todo o território estadual.",
+  "a corrente marinha de Humboldt, que esfria o litoral maranhense e favorece a formação de nuvens de chuva.",
+  "a Massa Polar Atlântica, cuja penetração periódica provoca geadas no sul do estado e chuvas intensas no litoral.",
+  "o fenômeno La Niña, que torna o clima semiárido em todo o território e reduz as chuvas do período chuvoso."
+ ],
+ "gab": "A",
+ "com": "O IMESC aponta a ZCIT, com apoio da massa Equatorial Continental no noroeste, como responsável pela distribuição das chuvas. A La Niña, ao contrário do que diz o enunciado errado, tende a aumentar as chuvas; Humboldt é corrente do Pacífico, e geadas não são típicas do estado.",
+ "tema": "Geografia"
+}
