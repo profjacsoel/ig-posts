@@ -76,8 +76,12 @@ def etiqueta(d, x, y, texto, tema):
     w = int(spaced_w(texto, f, 1.5)) + 48
     d.rectangle([x, y, x + w, y + 55], fill=RED)
     spaced(d, (x + 24, y + 40), texto, f, WHITE, sp=1.5)
-    ft = mont(29, 800)
-    spaced(d, (x + w + 15, y + 38), tema, ft, GOLD, sp=2.2)
+    # tema longo: reduz a fonte ate caber dentro da margem direita
+    tx = x + w + 15
+    for tam, sp in ((29, 2.2), (27, 1.6), (25, 1.2), (23, 0.8), (21, 0.5), (19, 0.3)):
+        ft = mont(tam, 800)
+        if tx + spaced_w(tema, ft, sp) <= W - 40: break
+    spaced(d, (tx, y + 38), tema, ft, GOLD, sp=sp)
 
 def pergunta(item, numero, tema, saida):
     im = fundo(); d = ImageDraw.Draw(im, 'RGBA')
