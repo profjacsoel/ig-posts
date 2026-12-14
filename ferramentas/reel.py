@@ -130,13 +130,14 @@ def paste_el(frame, el, cx, y, t, t0, dur=0.4, rise=70, center=True):
 
 
 # =====================================================================
-#  Reel de questao (25 s): gancho 4 s + questao 15 s + chamada 6 s
+#  Reel de questao (25 s): questao na tela desde o 1o quadro (4 s + 15 s de contagem) + chamada 6 s
 #  Uso: python3 reel.py item.json saida.mp4 "AREA" ["Fonte: ..."]
 #       python3 reel.py item.json pasta_preview --preview "AREA"
 # =====================================================================
 import tempfile, shutil, json
 
-D = {'h': 4.0, 's4': 15.0, 'c': 6.0}
+LEITURA, CONTAGEM = 4.0, 15.0  # 4 s de leitura + 15 s de contagem
+D = {'q': LEITURA + CONTAGEM, 'c': 6.0}
 ITEM = None
 AREA = ''
 FONTE = None
@@ -197,17 +198,14 @@ def opt_el2(letter, lines, fa, rh):
 
 def frame_for(scene, t):
     fr = BG.copy()
-    if scene == 'h':
-        paste_el(fr, get('ha', lambda: tag_el('ATENÇÃO, CONCURSEIRO!', size=60)), 540, 250, t, 0.0, dur=0.25, rise=30)
-        paste_el(fr, get('hb', lambda: text_el('QUESTÃO', anton(300), pad=40)), 540, 450, t, 0.1, dur=0.3, rise=0)
-        paste_el(fr, get('hc', lambda: text_el('RELÂMPAGO', anton(215), gold=True, pad=50)), 540, 770, t, 0.25, dur=0.3, rise=0)
-        paste_el(fr, get('hd', lambda: area_el(56)), 540, 1090, t, 0.5, dur=0.3, rise=30)
-        paste_el(fr, get('he', lambda: text_el('você tem 15 segundos', pop(52))), 540, 1200, t, 0.7, dur=0.3, rise=30)
-        paste_el(fr, figure_el(t, 'scratch', 0.6), 540, 1370, t, 0.4, dur=0.3)
-    elif scene == 's4':
+    if scene == 'q':
         L = layout()
-        paste_el(fr, get('s4tag', lambda: tag_el('QUESTÃO DE CONCURSO', size=48)), 540, 90, t, 0.0, dur=0.3, rise=30)
-        paste_el(fr, get('s4a', lambda: area_el(50)), 540, 190, t, 0.1, dur=0.3, rise=30)
+        # tudo ja visivel no quadro 0 (t0 negativo = sem animacao de entrada)
+        if t < LEITURA:
+            paste_el(fr, get('gancho', lambda: tag_el('ATENÇÃO, CONCURSEIRO!', size=48)), 540, 90, t, -1.0)
+        else:
+            paste_el(fr, get('s4tag', lambda: tag_el('QUESTÃO DE CONCURSO', size=48)), 540, 90, t, -1.0)
+        paste_el(fr, get('s4a', lambda: area_el(50)), 540, 190, t, -1.0)
         def mk_panel():
             pn = Image.new('RGBA', (980, L['ph']), (0, 0, 0, 0))
             dd = ImageDraw.Draw(pn)
@@ -216,15 +214,15 @@ def frame_for(scene, t):
             for i, ln in enumerate(L['ls']):
                 dd.text((40, 32 + i * L['lh'] + L['lh'] * 0.78), ln, font=f, fill=(255, 255, 255, 255), anchor='ls')
             return pn
-        paste_el(fr, get('panel', mk_panel), 540, 290 + L['dy'], t, 0.2, dur=0.4, rise=40)
+        paste_el(fr, get('panel', mk_panel), 540, 290 + L['dy'], t, -1.0)
         y = L['top'] + L['dy']
         for i, (al, rh) in enumerate(L['rows']):
             e = get('o%d' % i, lambda i=i, al=al, rh=rh: opt_el2('ABCDE'[i], al, L['fa'], rh))
-            paste_el(fr, e, 540, y, t, 0.9 + i * 0.35, dur=0.35, rise=50)
+            paste_el(fr, e, 540, y, t, -1.0)
             y += rh + 14
         if FONTE:
-            paste_el(fr, get('fonte', lambda: text_el(FONTE, popm(32), (170, 205, 190))), 540, 1625, t, 3.0, dur=0.3, rise=0)
-        frac = max(0.0, 1 - t / D['s4'])
+            paste_el(fr, get('fonte', lambda: text_el(FONTE, popm(32), (170, 205, 190))), 540, 1625, t, -1.0)
+        frac = min(1.0, max(0.0, 1 - (t - LEITURA) / CONTAGEM))
         bar = Image.new('RGBA', (900, 18), (0, 0, 0, 0))
         bd = ImageDraw.Draw(bar)
         bd.rounded_rectangle([0, 0, 899, 17], 9, fill=(30, 60, 48, 255))
@@ -276,7 +274,7 @@ def gerar(item, area, saida, fonte=None):
     layout()  # calcula antes do fork
     tmp = tempfile.mkdtemp(prefix='reel_')
     js, parts = [], []
-    for s, ch in (('h', None), ('s4', 150), ('c', None)):
+    for s, ch in (('q', 150), ('c', None)):
         N = int(D[s] * FPS)
         if ch:
             for k in range(0, N, ch):
@@ -300,7 +298,7 @@ if __name__ == '__main__':
         pasta = sys.argv[2]; area = sys.argv[-1]
         ITEM, AREA, FONTE = item, area, None
         os.makedirs(pasta, exist_ok=True)
-        for k, (s, t) in enumerate((('h', 2.5), ('s4', 1.2), ('s4', 12.0), ('c', 4.0))):
+        for k, (s, t) in enumerate((('q', 0.0), ('q', 5.0), ('q', 16.0), ('c', 4.0))):
             frame_for(s, t).save(f'{pasta}/p{k}.png')
     else:
         gerar(item, sys.argv[3], sys.argv[2], sys.argv[4] if len(sys.argv) > 4 else None)
