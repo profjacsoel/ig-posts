@@ -1,0 +1,13 @@
+{
+ "id": "LP4-21",
+ "enun": "A frase “Os alunos entregaram os trabalhos aos professores”, ao ser transposta para a voz passiva analítica, será escrita assim:",
+ "alts": [
+  "Os trabalhos foram entregues aos professores pelos alunos.",
+  "Os trabalhos foi entregue aos professores pelos alunos.",
+  "Os trabalhos entregaram-se aos professores pelos alunos.",
+  "Os trabalhos foram entregues pelos professores aos alunos.",
+  "Os alunos foram entregues aos professores como trabalhos."
+ ],
+ "gab": "A",
+ "com": "Na passiva analítica, o objeto direto vira sujeito (“os trabalhos”), o verbo assume a forma “ser” + particípio, concordando com o novo sujeito (“foram entregues”), e o antigo sujeito vira agente da passiva (“pelos alunos”)."
+}
