@@ -1,0 +1,13 @@
+{
+ "id": "LP2-29",
+ "enun": "Leia o período: “Pedro comprou livros; Ana, revistas.” A omissão do verbo “comprou” na segunda oração, por já ter aparecido na primeira, constitui",
+ "alts": [
+  "pleonasmo, pois a ideia expressa pelo verbo é repetida de modo desnecessário na mesma oração.",
+  "polissíndeto, pois as orações são ligadas por conjunções repetidas, a fim de dar ritmo à frase.",
+  "silepse, pois a concordância se faz com a ideia e não com a forma gramatical das palavras.",
+  "anacoluto, pois a construção da frase é interrompida e retomada por outra estrutura sintática.",
+  "zeugma, tipo de elipse em que o termo omitido já foi mencionado e é facilmente recuperado pelo contexto."
+ ],
+ "gab": "E",
+ "com": "A omissão de termo já expresso (aqui, o verbo “comprou”) é zeugma. Pleonasmo seria repetição; polissíndeto, repetição de conjunções."
+}
