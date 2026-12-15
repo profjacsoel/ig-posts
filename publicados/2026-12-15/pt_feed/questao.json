@@ -1,0 +1,13 @@
+{
+ "id": "PLP6-27",
+ "enun": "Está correto o emprego do pronome relativo, de acordo com a norma-padrão, em:",
+ "alts": [
+  "O poeta de quem as obras li ontem era maranhense.",
+  "A escola na qual estudei nela foi reformada no ano passado.",
+  "O assunto que me referi na aula será cobrado na prova.",
+  "O aluno cujo o pai veio à reunião foi aprovado.",
+  "A pesquisa em cujos resultados o professor se baseou foi publicada."
+ ],
+ "gab": "E",
+ "com": "\"Basear-se em\": a preposição vem antes de \"cujos\", que concorda com \"resultados\" e não leva artigo depois de si. \"Cujo o pai\" tem artigo indevido. \"Referir-se a\" exige \"a que\" (ou \"ao qual\"). \"Na qual... nela\" repete o termo (pleonasmo vicioso). Para indicar posse, usa-se \"cujas obras li\", e não \"de quem as obras\"."
+}
