@@ -1,0 +1,13 @@
+{
+ "id": "LP4-07",
+ "enun": "Dentre as palavras a seguir, a única formada por parassíntese, isto é, pelo acréscimo simultâneo de prefixo e de sufixo ao radical, é",
+ "alts": [
+  "reaprender.",
+  "infelizmente.",
+  "enriquecer.",
+  "guarda-chuva.",
+  "felizmente."
+ ],
+ "gab": "C",
+ "com": "“Enriquecer” = en- + rico + -ecer: nenhum dos dois acréscimos existe isoladamente (não há “enrico” nem “riquecer”). “Reaprender” é prefixação; “infelizmente” e “felizmente” são sufixação (e prefixação em in-feliz); “guarda-chuva” é composição."
+}
