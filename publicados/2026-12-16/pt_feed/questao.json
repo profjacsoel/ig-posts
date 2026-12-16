@@ -1,0 +1,13 @@
+{
+ "id": "CGLP4-09",
+ "enun": "As normas de concordância estão plenamente observadas na frase:",
+ "alts": [
+  "Faltava, naquela tarde, três alunos da turma.",
+  "Os próprios alunos explicaram a ausência dos colegas.",
+  "Seguia anexo ao plano de aula as listas de chamada.",
+  "A professora ficou meia confusa com o riso inesperado da turma.",
+  "Estavam incluso no plano o tempo e as perguntas."
+ ],
+ "gab": "B",
+ "com": "\"Próprios\" concorda em gênero e número com \"alunos\". (C): \"Seguiam anexas… as listas\". (A): \"Faltavam… três alunos\". (D): \"meio\" é advérbio e não varia: \"meio confusa\". (E): \"Estavam inclusos… o tempo e as perguntas\"."
+}
