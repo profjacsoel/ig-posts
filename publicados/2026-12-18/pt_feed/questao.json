@@ -1,0 +1,13 @@
+{
+ "id": "CGLP5-21",
+ "enun": "Transpondo-se para o discurso indireto a fala \"Vou falar da cooperativa amanhã\", dita por Dona Celeste ao neto, obtém-se:",
+ "alts": [
+  "Dona Celeste disse ao neto: falaria da cooperativa no dia seguinte.",
+  "Dona Celeste disse ao neto que vai falar da cooperativa amanhã.",
+  "Dona Celeste disse ao neto que fosse falar da cooperativa no dia seguinte.",
+  "Dona Celeste disse ao neto que vá falar da cooperativa no dia seguinte.",
+  "Dona Celeste disse ao neto que ia falar da cooperativa no dia seguinte."
+ ],
+ "gab": "E",
+ "com": "No discurso indireto, o presente \"vou\" passa ao pretérito imperfeito \"ia\" (ou ao futuro do pretérito) e \"amanhã\" passa a \"no dia seguinte\". Manter \"vai\" e \"amanhã\" é conservar as marcas do momento da fala. O subjuntivo (fosse, vá) transforma a declaração em ordem dada ao neto. Os dois-pontos sem conjunção \"que\" misturam os discursos."
+}
