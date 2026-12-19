@@ -1,0 +1,13 @@
+{
+ "id": "PLP6-30",
+ "enun": "Ocorre silepse de pessoa em:",
+ "alts": [
+  "Eu prefiro a poesia; ele, a prosa.",
+  "Vossa Excelência está cansado depois da longa sessão.",
+  "Os brasileiros adoramos uma boa conversa no fim da tarde.",
+  "O professor, ninguém sabia onde ele estava.",
+  "A multidão entrou no estádio e gritavam sem parar."
+ ],
+ "gab": "C",
+ "com": "O sujeito está na 3ª pessoa (\"os brasileiros\"), mas o verbo vai para a 1ª do plural (adoramos), porque quem fala se inclui no grupo: silepse de pessoa. \"Vossa Excelência está cansado\" é silepse de gênero. \"A multidão... gritavam\" é silepse de número. A omissão de \"prefere\" é zeugma. E \"O professor, ninguém sabia onde ele estava\" é anacoluto."
+}
