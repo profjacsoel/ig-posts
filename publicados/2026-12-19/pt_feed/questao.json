@@ -1,0 +1,13 @@
+{
+ "id": "LP4-20",
+ "enun": "Assinale a frase em que o pronome relativo está empregado de acordo com a norma-padrão.",
+ "alts": [
+  "O prédio aonde trabalho fica distante do centro.",
+  "Esta é a aluna cujo a mãe é professora.",
+  "A cidade que moro é pequena e tranquila.",
+  "O filme que assisti ontem ganhou prêmios.",
+  "A professora com quem estudei é maranhense."
+ ],
+ "gab": "E",
+ "com": "“Com quem estudei” respeita a regência (“estudar com alguém”). Corrigindo as demais: “onde trabalho”; “cuja mãe”; “em que moro”."
+}
