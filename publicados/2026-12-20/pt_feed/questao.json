@@ -1,0 +1,13 @@
+{
+ "id": "LP3-27",
+ "enun": "Leia a manchete: “Polícia prende suspeito de roubo de carro armado.” A ambiguidade da manchete decorre",
+ "alts": [
+  "de “armado” poder modificar “suspeito”, “roubo” ou “carro”, pela posição na frase.",
+  "do uso de uma palavra de sentido figurado, que impede a interpretação literal.",
+  "da ausência do sujeito, que não permite identificar quem realizou a prisão.",
+  "da repetição de preposições, que obscurece a relação entre os termos da frase.",
+  "do uso de gíria, que impede a compreensão da mensagem por qualquer leitor."
+ ],
+ "gab": "A",
+ "com": "O adjetivo “armado” pode se referir ao suspeito, ao roubo ou ao carro, por ocupar posição final: ambiguidade sintática. A manchete traz sujeito (“Polícia”) e não tem figuras de linguagem nem gíria."
+}
