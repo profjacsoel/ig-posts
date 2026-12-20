@@ -1,0 +1,13 @@
+{
+ "id": "LP4-14",
+ "enun": "Assinale a frase em que a colocação do pronome átono está de acordo com a norma-padrão.",
+ "alts": [
+  "Nunca me disseram a verdade sobre o caso.",
+  "Nunca disseram-me a verdade sobre o caso.",
+  "Quem disse-me que a prova foi adiada?",
+  "Me deram os documentos hoje de manhã.",
+  "Ela não deu-me o recado a tempo."
+ ],
+ "gab": "A",
+ "com": "Palavras de sentido negativo (“nunca”, “não”) e pronomes interrogativos (“quem”) atraem o pronome átono: próclise. Em início de frase, no registro formal, não se inicia com pronome oblíquo átono (“Deram-me os documentos”)."
+}
