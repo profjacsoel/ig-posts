@@ -1,0 +1,14 @@
+{
+ "id": "GH1-10",
+ "enun": "Considere a lista dos cinco municípios mais populosos do Maranhão no Censo 2022: São Luís (1.037.775), Imperatriz (273.110), São José de Ribamar (244.579), Timon (174.465) e Caxias (156.973). Sobre esses municípios, é correto afirmar que",
+ "alts": [
+  "apenas São Luís e São José de Ribamar estão na Ilha do Maranhão, e Timon integra a RIDE de Teresina, capital do Piauí.",
+  "todos estão na Ilha do Maranhão, onde a conurbação reúne também Paço do Lumiar e Raposa.",
+  "Timon e Imperatriz fazem divisa com o Tocantins, estado que limita o Maranhão ao sul.",
+  "Caxias é o segundo município mais populoso do estado e sedia a Região Geográfica Intermediária de Imperatriz.",
+  "Imperatriz é capital da Região Geográfica Intermediária de Caxias e a segunda maior do estado em população urbana."
+ ],
+ "gab": "A",
+ "com": "Apenas São Luís e São José de Ribamar estão na Ilha; Imperatriz, Timon e Caxias ficam fora dela, e Timon integra a RIDE de Teresina. Imperatriz, e não Caxias, é a segunda mais populosa, e a Intermediária de Imperatriz tem sede na própria cidade.",
+ "tema": "Geografia"
+}
