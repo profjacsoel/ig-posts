@@ -1,0 +1,13 @@
+{
+ "id": "CGLP1-18",
+ "enun": "Transpondo-se para a voz passiva a frase A escola desperdiça a chance de formar leitores, a forma verbal resultante será:",
+ "alts": [
+  "tinha sido desperdiçada",
+  "é desperdiçada",
+  "foi desperdiçada",
+  "desperdiça-se",
+  "era desperdiçada"
+ ],
+ "gab": "B",
+ "com": "O verbo \"desperdiça\" está no presente do indicativo. Na passiva analítica: SER no presente + particípio: \"A chance de formar leitores é desperdiçada pela escola\". \"Desperdiça-se\" é passiva sintética e não seria a forma \"resultante\" com agente expresso."
+}
