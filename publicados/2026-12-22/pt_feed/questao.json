@@ -1,0 +1,13 @@
+{
+ "id": "LP4-04",
+ "enun": "Leia a frase: “Tem muitos alunos novos na escola este ano.” Na fala culta cotidiana, é comum o uso do verbo “ter” com o sentido de “existir”. De acordo com a norma-padrão, a frase seria escrita assim:",
+ "alts": [
+  "“Há muitos alunos novos na escola este ano.”",
+  "“Haverá muitos alunos novos na escola este ano.”",
+  "“Têm muitos alunos novos na escola este ano.”",
+  "“Existe muitos alunos novos na escola este ano.”",
+  "“Houveram muitos alunos novos na escola este ano.”"
+ ],
+ "gab": "A",
+ "com": "Com sentido de existir, o verbo “haver” é impessoal e fica na 3ª pessoa do singular: “Há muitos alunos”. Mudar o tempo (“haverá”) altera o sentido; “têm” e “existe” estão em desacordo com a norma-padrão ou com a concordância (“existem”); “houveram” viola a impessoalidade."
+}
