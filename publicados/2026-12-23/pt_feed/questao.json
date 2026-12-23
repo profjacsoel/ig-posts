@@ -1,0 +1,13 @@
+{
+ "id": "LP3-28",
+ "enun": "A frase “Ele disse: ‘Amanhã não irei à escola’”, em discurso direto, deve ser transposta para o discurso indireto como:",
+ "alts": [
+  "Ele disse que amanhã não irei à escola.",
+  "Ele disse que, no dia seguinte, não iria à escola.",
+  "Ele disse que, amanhã, não irá à escola.",
+  "Ele disse que no dia anterior não foi à escola.",
+  "Ele disse que hoje não ia à escola."
+ ],
+ "gab": "B",
+ "com": "Na passagem do discurso direto ao indireto, mudam a pessoa verbal, o tempo e o advérbio: “amanhã” → “no dia seguinte”; “irei” (futuro do presente) → “iria” (futuro do pretérito), com verbo de elocução no passado."
+}
