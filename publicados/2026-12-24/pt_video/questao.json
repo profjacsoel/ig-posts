@@ -1,0 +1,13 @@
+{
+ "id": "LP4-22",
+ "enun": "Assinale a frase em que há ERRO de concordância verbal com o pronome “se”.",
+ "alts": [
+  "Precisa-se de professores de Língua Portuguesa.",
+  "Vendem-se livros usados na biblioteca.",
+  "Aluga-se salas comerciais no centro da cidade.",
+  "Alugam-se casas para o período das férias.",
+  "Trata-se de um assunto muito importante."
+ ],
+ "gab": "C",
+ "com": "Com “se” apassivador, o verbo concorda com o sujeito paciente: “Alugam-se salas”. Com verbos que pedem preposição (precisar de, tratar de), o “se” indica indeterminação do sujeito e o verbo fica no singular. Logo, o erro está em “aluga- se salas”."
+}
