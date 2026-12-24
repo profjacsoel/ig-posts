@@ -1,0 +1,13 @@
+{
+ "id": "LP4-10",
+ "enun": "Assinale a frase que está de acordo com a norma-padrão quanto à concordância verbal.",
+ "alts": [
+  "Houveram muitos problemas na aplicação da prova.",
+  "Fazem dois anos que a escola foi reformada.",
+  "Devem haver soluções para o impasse.",
+  "Existem muitos desafios a serem vencidos pelos professores da rede estadual.",
+  "Haviam dúvidas sobre o edital do concurso."
+ ],
+ "gab": "D",
+ "com": "“Existir” é pessoal e concorda com o sujeito (“desafios”). “Haver” com sentido de existir ou ocorrer é impessoal (“houve”, “havia”, “deve haver”); “fazer” indicando tempo decorrido também é impessoal (“faz dois anos”)."
+}
