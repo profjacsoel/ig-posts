@@ -1,0 +1,13 @@
+{
+ "id": "CGLP3-08",
+ "enun": "Verifica-se o emprego de vírgula para assinalar a elipse (supressão) de um verbo em:",
+ "alts": [
+  "As estudantes, de farda azul, ocupam o fundo",
+  "Você, leitor, talvez nunca tenha pegado o ônibus das seis",
+  "a senhora ia sentada, a bacia no colo",
+  "O cobrador conhece todo mundo pelo nome e, quando falta troco, anota a dívida",
+  "um rapaz levantou-se, outro segurou a bacia"
+ ],
+ "gab": "C",
+ "com": "Em \"a bacia no colo\", está subentendido o verbo (\"a bacia [ia] no colo\"); a vírgula marca essa elipse. Em (A), as vírgulas isolam a expressão \"de farda azul\", intercalada. Em (B), a vírgula isola o vocativo; em (E), separa orações coordenadas; em (D), isola oração adverbial intercalada."
+}
