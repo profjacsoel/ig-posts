@@ -1,0 +1,13 @@
+{
+ "id": "LP3-14",
+ "enun": "Leia a frase. “O diretor disse ao professor que ele seria promovido no próximo ano.” Do ponto de vista da coesão referencial, o problema do período é",
+ "alts": [
+  "a ausência de conectivo entre as orações, que impede a compreensão da relação lógica entre elas.",
+  "o uso da voz passiva, que torna impossível identificar o agente da promoção.",
+  "a repetição desnecessária do substantivo “professor”, que torna o período redundante.",
+  "a falta de concordância entre o verbo “seria” e o sujeito “diretor”, que está no singular.",
+  "a ambiguidade do pronome “ele”, que pode se referir ao diretor ou ao professor."
+ ],
+ "gab": "E",
+ "com": "O pronome “ele” admite duas referências (o diretor ou o professor). Pode-se desfazer a ambiguidade assim: “O diretor disse ao professor: ‘Você será promovido’” ou “O diretor disse ao professor que o próprio diretor seria promovido”. Os demais problemas apontados não existem."
+}
