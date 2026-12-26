@@ -1,0 +1,13 @@
+{
+ "id": "CGLP2-04",
+ "enun": "— Agora você vai jantar, tomar banho e dormir cedo. Transpondo-se a fala da mãe para o discurso indireto, obtém-se, de acordo com a norma-padrão:",
+ "alts": [
+  "A mãe disse que naquele momento ela iria jantar, tomar banho e dormir cedo.",
+  "A mãe disse que agora você ia jantar, tomar banho e dormir cedo.",
+  "A mãe disse que naquele momento ela vá jantar, tomar banho e dormir bem cedo.",
+  "A mãe disse que agora ela vai jantar, tomar banho e dormir cedo.",
+  "A mãe disse: naquele momento ela iria jantar, tomar banho e dormir cedo."
+ ],
+ "gab": "A",
+ "com": "No indireto: \"agora\" → \"naquele momento\"; \"você\" → \"ela\"; \"vai\" (presente com valor de futuro) → \"iria\" (futuro do pretérito). (D) e (B) mantêm marcas do discurso direto; (C) usa o subjuntivo sem motivo; (E) mantém os dois-pontos, típicos do direto."
+}
