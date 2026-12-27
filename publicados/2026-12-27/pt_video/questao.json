@@ -1,0 +1,13 @@
+{
+ "id": "LP4-27",
+ "enun": "Complete as lacunas: “___ você faltou à prova? Faltei ___ estava doente. Não sei o ___ de sua preocupação, nem ___ razão você se preocupa tanto.”",
+ "alts": [
+  "Porque – por que – porque – porquê",
+  "Por que – porque – porquê – por que",
+  "Por quê – porque – por que – porquê",
+  "Por que – por que – porquê – porque",
+  "Porque – porquê – por que – por que"
+ ],
+ "gab": "B",
+ "com": "Interrogação direta no início de frase: “por que”; resposta (explicação): “porque”; substantivo precedido de artigo (“o porquê”); “por que razão” (por que + substantivo)."
+}
