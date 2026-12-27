@@ -1,0 +1,13 @@
+{
+ "id": "LP4-08",
+ "enun": "Em português, as palavras podem ser formadas por derivação (prefixos e sufixos) ou composição (união de radicais). Os compostos por aglutinação, em que se perde parte dos elementos, são:",
+ "alts": [
+  "guarda-roupa, beija-flor e couve-flor.",
+  "planalto, fidalgo e vinagre.",
+  "pontapé, passatempo e girassol-do-campo.",
+  "infeliz, desleal e reaprender.",
+  "felizmente, tristeza e amizade."
+ ],
+ "gab": "B",
+ "com": "Em “planalto” (plano + alto), “fidalgo” (filho + de + algo) e “vinagre” (vinho + acre) há fusão e alteração fonética dos elementos (aglutinação). “Guarda- roupa”, “beija-flor” e “couve-flor” são justaposição; “infeliz”, “desleal” e “reaprender” são derivados por prefixação; “felizmente”, “tristeza” e “amizade”, por sufixação."
+}
