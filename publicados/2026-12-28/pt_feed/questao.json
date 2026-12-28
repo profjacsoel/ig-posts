@@ -1,0 +1,13 @@
+{
+ "id": "LP4-15",
+ "enun": "Complete a frase com as formas verbais que respeitam a norma-padrão quanto a tempo e modo: “Se os candidatos ___ a prova com atenção, ___ aprovados.”",
+ "alts": [
+  "fariam – seriam",
+  "fizerem – seriam",
+  "fizessem – serão",
+  "fizessem – seriam",
+  "fazem – seriam"
+ ],
+ "gab": "D",
+ "com": "A estrutura de hipótese irreal pede pretérito imperfeito do subjuntivo na oração condicional (“fizessem”) e futuro do pretérito na principal (“seriam”). As outras combinações misturam tempos e modos de modo incompatível."
+}
