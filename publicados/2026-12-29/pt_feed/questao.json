@@ -1,0 +1,13 @@
+{
+ "id": "CGLP3-25",
+ "enun": "a revolta não surgiu do nada, mas de tensões acumuladas durante décadas. No contexto, a expressão \"não… mas\" estabelece relação de",
+ "alts": [
+  "adição, somando duas causas igualmente importantes.",
+  "conformidade, indicando que a revolta seguiu exatamente o rumo das tensões.",
+  "retificação, negando uma ideia e afirmando outra em seu lugar.",
+  "tempo, indicando a sequência entre o nada e as tensões.",
+  "condição, indicando que a revolta dependia das tensões."
+ ],
+ "gab": "C",
+ "com": "A construção \"não X, mas Y\" nega uma ideia (surgiu do nada) e a substitui por outra (surgiu de tensões acumuladas): é uma relação de retificação, com valor adversativo."
+}
