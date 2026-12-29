@@ -50,7 +50,7 @@
     "CGLP4-17",
     "LP2-05"
    ],
-   "pos": 40
+   "pos": 41
   },
   "geografia": {
    "ordem": [
@@ -123,10 +123,10 @@
   "pt_video": {
    "banco": "portugues",
    "inicio": "2026-12-09",
-   "gabarito_pendente": "publicados/2026-12-28/pt_video/gabarito.jpg",
-   "gabarito_ontem": "publicados/2026-12-27/pt_video/gabarito.jpg",
-   "ultima_data": "2026-12-28",
-   "ultima_id": "LP2-23",
+   "gabarito_pendente": "publicados/2026-12-29/pt_video/gabarito.jpg",
+   "gabarito_ontem": "publicados/2026-12-28/pt_video/gabarito.jpg",
+   "ultima_data": "2026-12-29",
+   "ultima_id": "LP4-12",
    "numero": 1
   },
   "geo_video": {

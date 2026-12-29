@@ -1,0 +1,13 @@
+{
+ "id": "LP4-12",
+ "enun": "Assinale a frase em que a regência verbal está de acordo com a norma-padrão.",
+ "alts": [
+  "O candidato aspira o cargo de professor na rede estadual.",
+  "Os alunos obedecem as regras de conduta da escola.",
+  "Informei os alunos de que a data da prova foi alterada.",
+  "Prefiro estudar de manhã do que estudar à noite.",
+  "O filme que assisti ontem foi premiado em Cannes."
+ ],
+ "gab": "C",
+ "com": "“Informar alguém de/sobre algo” é regência correta. As demais frases correspondem a: “aspirar ao cargo”; “obedecer às regras”; “preferir estudar de manhã a estudar à noite”; “o filme a que assisti”."
+}
