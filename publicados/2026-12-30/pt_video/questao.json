@@ -1,0 +1,13 @@
+{
+ "id": "CGLP2-17",
+ "enun": "As normas de concordância verbal estão plenamente observadas na frase:",
+ "alts": [
+  "Precisam-se de recursos para restaurar os casarões abandonados.",
+  "Fazem muitos anos que os moradores deixam o Centro Histórico.",
+  "Os custos do restauro, que se elevam a cada ano, afastam os proprietários.",
+  "Existe, no Centro Histórico de São Luís, centenas de imóveis à espera de restauro.",
+  "O conjunto de sobrados e mirantes atraem visitantes do mundo inteiro."
+ ],
+ "gab": "C",
+ "com": "Em (C), \"afastam\" concorda com \"Os custos\", e \"se elevam\" concorda com o antecedente do \"que\" (\"custos\"). (D): \"Existem centenas\". (E): o núcleo é \"conjunto\" → \"atrai\". (A): com verbo transitivo indireto, o \"se\" indetermina o sujeito → \"Precisa-se de recursos\". (B): \"fazer\" indicando tempo é impessoal → \"Faz muitos anos\"."
+}
