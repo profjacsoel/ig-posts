@@ -1,0 +1,13 @@
+{
+ "id": "LP4-26",
+ "enun": "Assinale a frase grafada de acordo com o Acordo Ortográfico em vigor quanto à acentuação.",
+ "alts": [
+  "Eles crêem que a ideia é boa e veem vantagens no plano.",
+  "Eles creem que a idéia é boa e veem vantagens no plano.",
+  "Eles creem que a ideia é boa e veem vantagens no plano.",
+  "Eles creem que a ideia é boa e vêem vantagens no plano.",
+  "Eles creem que a ideia é boa e veêm vantagens no plano."
+ ],
+ "gab": "C",
+ "com": "Pelo Acordo de 1990, as formas “creem”, “veem” (e “leem”, “deem”) perderam o acento circunflexo, e “ideia” perdeu o acento agudo (paroxítona com ditongo aberto ei)."
+}
