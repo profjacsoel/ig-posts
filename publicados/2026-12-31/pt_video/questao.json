@@ -1,0 +1,13 @@
+{
+ "id": "LP2-27",
+ "enun": "Observe as frases e assinale aquela em que há a figura de linguagem chamada metonímia.",
+ "alts": [
+  "“O vento sussurrava segredos pela janela.”",
+  "“Seus olhos são duas estrelas no meio da noite.”",
+  "“Li Gonçalves Dias nas férias e gostei muito.”",
+  "“Ficou tão feliz que subiu ao céu de alegria.”",
+  "“Silêncio, silêncio ensurdecedor da sala.”"
+ ],
+ "gab": "C",
+ "com": "Em “Li Gonçalves Dias”, o nome do autor substitui sua obra: metonímia. O vento que sussurra é prosopopeia; os olhos como estrelas, metáfora; subir ao céu de alegria, hipérbole; “silêncio ensurdecedor”, paradoxo."
+}
